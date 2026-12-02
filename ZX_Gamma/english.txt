@@ -8,4 +8,20 @@ Graph	256x192x15
 In ROM	Basic
 Group	ZX Spectrum 48
 
-TODO
+"Gamma," "Gamma Gaming Complex," or "Processor" is a Soviet ZX Spectrum
+48-compatible computer. It was produced at the "Processor" factory in Voronezh.
+The manufacturing date indicated on my computer is 1991.
+
+The computer's ROM differs from the original ZX Spectrum 48. In the character
+generator, lowercase English letters are replaced by uppercase Russian letters,
+and Sinclair BASIC messages are translated into Russian. Because of this, some
+programs and games look very strange.
+
+On the rear panel of the case, there are six DIN ports for connecting a TV, a
+monitor, a joystick, an external power supply, a tape input, and a tape output.
+Inside the case, there are two boards: a keyboard board (53PK16-2red2) and a
+system board (B28). At least three revisions of the latter existed.
+
+In the early 90s, the entire country was flooded with similar simple,
+low-quality, and inexpensive computers. People did not have the money for more
+modern computers.

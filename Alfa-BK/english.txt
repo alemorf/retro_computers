@@ -8,10 +8,8 @@ Text	64x25x2
 Graph	128x62x2
 Group	Radio 86RK
 
-Alfa-BK is a Radio 86RK computer with 32 kB of RAM in a 3 mm thick steel case.
-One case weighs 5 kg. This computer uses a simple keyboard. A couple of layers
-of film are glued onto a sheet of textolite. The user presses the film against
-the textolite with his finger and closes the contact. After 25 years, the
-keyboard works clearly.
-
-
+The Alfa-BK is a Radio-86RK clone featuring 32 KB of RAM inside a heavy-duty
+3 mm steel case—the case alone weighs 5 kg. It uses an ultra-simple membrane
+keyboard made of a couple of film layers glued directly onto a PCB; pressing
+the film down against the board closes the contact. Even 25 years later,
+the keyboard works flawlessly.
