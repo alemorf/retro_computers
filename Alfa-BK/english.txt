@@ -3,7 +3,7 @@ Alfa-BK
 Year	≤1990
 RAM	32 kB
 ROM	2 kB
-CPU	i8080 1.7 MHz
+CPU	К580ВМ80А 1.7 MHz
 Text	64x25x2
 Graph	128x62x2
 Group	Radio 86RK

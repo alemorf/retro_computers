@@ -2,14 +2,16 @@ Electronica MS5316 Floppy drive
 
 Year	≤1992
 
-"Electronica MS5316" is a case with a power supply and a floppy drive. Inside
-the case different Soviet drives could be installed: MS5305, MS5311, MS5313 and
-even foreign drives. For example, I have a japanese drive "MITSUBISHI ELECTRIC 
-U288Y073". The lever is in the wrong place. Part of the case front panel is cut
-out. Eyewitnesses said to me that it was in this form that it was sold.
+The Elektronika MS 5316 is an external enclosure with a built-in power supply
+and a floppy disk drive. Various Soviet models could be installed inside the
+case: the MS5305, MS5311, MS5313, and even foreign equivalents. For example,
+my unit houses a Japanese Mitsubishi Electric U288Y073 drive. Its faceplate
+doesn't quite fit the case: the disk latch lever is in the wrong spot, so part
+of the enclosure's front panel is simply cut out. Eyewitnesses told me that the
+device actually went on sale looking just like this.
 
-Some Soviet home computers could connect an external floppy drive. Floppy drive
-in the 80s was a dream. Drive with controller the drive sometimes cost more
-than the computer itself. User could buy a floppy drive without a case and
-just put it on the table near the computer. And use it without a case.
-Or user could buy such a nice external floppy drive.
+Some Soviet home computers supported connecting an external floppy drive. In the
+late 1980s, a floppy drive was a dream. A drive with a disk controller sometimes
+cost more than the computer itself. Of course, you could save money, buy a bare
+drive without a case, and just lay it on the desk next to the computer. But it
+was much nicer to get a neat external unit like this one.

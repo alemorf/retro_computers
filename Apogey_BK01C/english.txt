@@ -3,36 +3,40 @@ Apogey BK01C
 Year	1988
 RAM	52 kB
 ROM	4 kB
-CPU	i8080 1.7 MHz
+CPU	К580ВМ80А 1.7 MHz
 Text	64x25x8
-Graph	128x62x8
+Graph	192x102x8
 Group	Radio 86RK
 
-Apogee BK01C is a Soviet home computer, an improved version computer Radio 86RK.
-In Apogee the RAM was increased to 52 kB. Added three-channel sound generator
-(i8253 chip). Added an alternative character generator with character size of 
-6x4 pixels, which allows you to display pseudographic resolution 192x102. Or 
-384x204 with skillful use of character generator.
+The Apogey BK-01 is a Soviet home computer, an improved version of the
+Radio-86RK. In the Apogey, the RAM was expanded to 52 KB, and a three-channel
+sound generator (the KR580VI53 chip) was added along with an alternative
+character generator featuring a 6×4 pixel character size. In this mode, the
+character cell height is programmatically reduced to 4 dots (51 visible lines
+out of 64 at a 51 Hz refresh rate), allowing for semigraphics at a resolution
+of 192×102 or even 384×204 pixels with clever use of the character generator.
 
-There are two versions of the computer: Apogey BK01 and Apogey BK01C. Apogey
-BK01C has 8 colors. The screen displays colored characters on a black
-background, or black symbols on a colored background. In pseudographic mode,
-this means two colors into a matrix of 3x2 dots, one of which is black. Apogee
-BK01 is a black and white. It can increase brightness of the background 
-and the symbol at the same time. On the screen 4 colors can be displayed: 
-black (background), dark gray (bright background), light gray (symbol), 
-white (bright symbol).
+There are two versions of the computer: the Apogey BK-01 and the Apogey BK-01C.
+The BK-01C model adds 8 colors: the screen displays either colored characters
+on a black background or black characters on a colored background. In
+semigraphics mode, this provides two colors per 3×2 dot matrix, one of which
+must be black. The base Apogey BK-01 remains monochrome, featuring only
+increased background brightness (which affects the character simultaneously).
+The screen can display 4 shades: black (background), dark gray (bright
+background), light gray (character), and white (bright character).
 
-The i8275 chip, on which the Radio 86RK video adapter is built, supported output
-of a color image, but for the sake of simplicity of the Radio 86RK scheme, it
-contains a color output did not do. Color output was done in Apogey BK01C. Color
-management in i8275 for the programmer was implemented extremely inconveniently.
-The programmer wrote into video memory a special value with codes 80h - 9Fh,
-which changed the color of all characters following it. These characters could
-be displayed as spaces, but then there were unused positions on the screen. Or
-the video controller could work without spaces, but this would shift the entire
-video memory by one character. The address symbol in video memory with certain
-coordinates depended on the previous characters and in general could be anything.
-Well, no more than 16 color changes were allowed per line. And also the
-desynchronization of the DMA controller and video adapter, which led to
-twitching and shifting of the screen.
+The KR580VG75 chip, which powers the Radio-86RK video adapter, natively supports
+color output, though it was omitted in the RK to simplify the circuitry. This
+capability was finally implemented in the Apogey.
+
+However, color management on the KR580VG75 is extremely awkward from a
+programmer's perspective. Special control codes (80h–9Fh) have to be written
+directly into video memory, changing the color of all subsequent characters.
+These codes can be displayed on screen as blank spaces, which wastes usable
+character cells. Alternatively, the video controller can operate without
+displaying these spaces, but doing so shifts the entire subsequent video
+memory. As a result, the video memory address of a character at specific
+coordinates depends on the preceding characters in the line and can essentially
+end up anywhere. Furthermore, only up to 16 color changes per scanline are
+allowed, and overloading it can cause desynchronization between the DMA
+controller and the video adapter, leading to screen jitter and image tearing.
