@@ -1,34 +1,34 @@
-Bashkiria
+Bashkiria-2M
 
 Year	1989
 RAM	128 kB
 ROM	8 kB
-CPU	i8080 2 MHz
+CPU	К580ВМ80А 2 MHz
 Graph	384x256x16, palette 64 colors
 
-Bashkiria-2M was developed at the Bashkir Research and Production Association
-named of S. M. Kirov, in the Republic of Bashkiria, from which the computer got
-its name. The computer is rare and there are very few native programs for it,
-but the CP/M operating system partially compensates for this. This computer
-solves two major problems for running CP/M programms. Programs do not have
-enough RAM and the screen scrolls up for a long time. The computer has 128 KB of
-RAM, and the video has vertical hardware scrolling. It allows you to use CP/M to
-the maximum.
+The computer was developed at the Bashkir Scientific and Production Association
+named after S. M. Kirov in Ufa (Bashkir ASSR), which is where it got its name.
+It is a rare machine with very little native software, though this drawback is
+partially offset by the CP/M operating system. The Bashkiria 2M solves two major
+pain points of running CP/M: limited RAM and slow text scrolling. The system
+comes with 128 KB of RAM (64 KB of main memory and 64 KB of video memory), and
+its video adapter features hardware vertical scrolling. This allows you to push
+CP/M to its limits.
 
-"To the maximum" with the proviso that the screen resolution would be a little
-more. The screen resolution of Bashkiria 2M is 384x256 pixels. This is the
-optimal resolution for color TVs or monitors of the time. The graininess and
-focusing of televisions (CRT) allows you to see individual pixels. In addition,
-the proportions of a pixel at this resolution are close to a square. But working
-in CP/M, that is, working with text at 512 or 640 pixels, is more convenient.
-In these modes, you can draw 80 characters per line in a clear font.
+"To its limits" comes with one caveat—a slightly higher screen resolution would
+have been nice. The Bashkiria 2M has a resolution of 384×256 pixels. This was
+optimal for the color TVs and monitors of that era: the dot pitch and focus of
+CRTs still allowed you to make out individual pixels, and the pixel aspect ratio
+at this resolution is close to square. However, working with text in CP/M is
+much more comfortable at a horizontal resolution of 512 or 640 pixels, which
+allows fitting 80 characters per line in a readable font.
 
-The computer can display 4 colors from a palette of 64 colors. The computer has
-a built-in LAN adapter and a printer port.
+The video system can display 4 colors simultaneously from a 64-color palette.
+The computer also includes a built-in printer port and a local network adapter.
 
-The computer was produced in two versions: student and teacher. The student
-computer came with an external ROM cartridge. Usually the BASIC programming
-language was stored there. The teacher's computer was supplied with an external
-floppy drive controller. It is impossible to connect the floppy drive controller
-to the student's computer, since not all the necessary signals were output to
-the student's computer expansion connector.
+The model was produced in two versions: student and teacher. The student version
+shipped with an external ROM cartridge, which usually contained a BASIC
+interpreter. The teacher's computer came with an external floppy disk
+controller. Connecting this controller to the student machine was impossible
+without modification, as not all the required signals were routed to its
+expansion port..

@@ -1,12 +1,58 @@
 Krista
 
-Year	≤1989
-RAM	32 kB
-ROM	2 kB
-CPU	i8080 1.7 MHz
+Year	1986
+RAM	32 KB
+ROM	2 KB
+CPU	K580VM80A 1.7 MHz
 Graph	128x62x2
-Text	64x25x2
-Sound	i8253
-Group	Radio 86RK
+Text	64x25x2, 64x31x2
+Sound	K580VI53
+Group	Radio-86RK
 
-TODO
+The "Krista" is the only Soviet home computer with a light pen.
+
+Imagine playing on your smartphone or tablet not with your finger, but with a
+stylus. If you don't know what a stylus is, just imagine tapping the screen with
+a small stick. In modern devices, the screen itself detects your touch. Many
+years ago, however, screens were completely "insensitive," and it was the light
+pen itself that reacted to contact.
+
+Inside the light pen, there is a photosensor that detects light coming from the
+screen. A CRT monitor screen doesn't stay lit continuously; instead, each dot on
+the screen flashes for a split second and then fades. Dot by dot, the image is
+transmitted from the computer to the monitor. Pixels flash on the screen one
+after another: 1, 2, 3, 4, 5... If the light pen is held over pixel 5 at the
+exact moment it flashes, the light hits the photosensor, which sends an
+electrical pulse back to the computer. This is how the computer knows that the
+light pen is positioned over the 5th pixel.
+
+For a light pen to work, the screen must flicker, and there must be zero lag
+between sending the signal for a dot from the computer and that dot appearing on
+the screen. Only a CRT monitor is capable of this. All modern LCD and OLED
+monitors introduce input lag and update the image entire rows at a time (rather
+than dot by dot), which is why a light pen will not work with them.
+
+The "Krista" is a clone of the "Radio-86RK" computer. It features a text-only
+video adapter with no true graphics and no color. The position of the light pen
+is detected with the precision of a single character cell. The maximum screen
+resolution is 64×51 characters (with a character cell 4 pixels high), meaning
+any picture you draw with the pen will only be 64×51 characters in size.
+
+Using semigraphic characters, the computer can display images at a resolution
+of 128×62 dots, though it cannot detect the light pen's coordinates with that
+level of precision.
+
+Despite these limitations, the "Krista" is a unique and fascinating machine in
+its own right. Among Soviet home computers, it is the only one equipped with a
+light pen. On top of that, the "Krista" features a very reliable reed-switch
+keyboard.
+
+In terms of software, the "Krista" is compatible with the "Mikrosha"
+computer—including the cassette tape recording format. Thanks to this, a large
+library of games and system utilities written for the "Mikrosha" runs seamlessly
+on the "Krista," while dedicated games and graphic editors with light pen
+support were also released specifically for it.
+
+Production of the "Krista" began in 1986 at the Murom Radio Measuring
+Instruments Plant (MZ RIP) in the Vladimir region. At least 4,500 units were
+manufactured in total (my own unit from 1989 carries serial number 4524).

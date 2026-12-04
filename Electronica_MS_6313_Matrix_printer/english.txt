@@ -2,4 +2,34 @@ Electronica MS6313
 
 Year	≤1991
 
-TODO
+The "Elektronika MS 6313" is a Soviet 9-pin dot matrix printer developed by the
+Mercury Design Bureau in Smolensk (hence the name of its signature built-in
+font, Mercury) and manufactured at the Kentavr and Diffuzion plants. Serial
+production lasted only a short time—roughly from 1990 to 1992—before being
+discontinued amid the collapse of the USSR. Nevertheless, the printer remained
+in demand and reliably served in people's homes for at least another 15 years,
+including mine.
+
+The printer connects to a computer via LPT/Centronics/IRPR-M or 
+COM/RS-232/"Styk S2" ports. It uses the Epson protocol and is fully compatible
+with the Epson LX-800 (early firmware versions used the command set of the
+"Elektronika MS 6307" printer). Thanks to this, the device easily worked with
+most computers and software without the need to hunt down rare drivers.
+
+The unit can print in several built-in fonts, supports downloadable custom
+fonts, and features italics, underlining, and bold text (achieved via a double
+pass of the print head), as well as condensing or expanding text ranging from
+40 to 160 characters per line. Naturally, it can also print graphics. The print
+resolution ranges from 60×72 to 240×216 dots per inch (dpi).
+
+Diagnostic routines are built into the ROM. Holding down the "ГОТ" (Ready),
+"ПС" (Line Feed), or "ПФ" (Form Feed) button on the control panel while powering
+on the printer causes it to endlessly print various test sequences. You can
+switch between draft and near-letter-quality (NLQ) modes on the fly during the
+test using the "КАЧ" (Quality) button. Holding down both "ПС" and "ПФ" together
+switches the device into hexadecimal dump mode, printing raw data received from
+the computer.
+
+Today, the main issue with the "MS 6313" is the carriage drive timing belt. Over
+35-plus years, the rubber belt has dried out and crumbled. Modern belts have a
+different tooth pitch, forcing restorers to mill or 3D-print new pulleys.

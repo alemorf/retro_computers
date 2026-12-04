@@ -4,24 +4,27 @@ Year	≤1981
 RAM	32 kB
 CPU	K1801VE1
 Graph	512x256x2
-Grouph	BK0010
+Grouph	BK-0010
 
-Electronica NC-8010 is a prototype of the BK0010 computer. A computer 
-Electronica NC-8010 was produced in only a few copies. You can look at this
-computer in the museums of Angstrem or Sitronics.
+The Elektronika NC-8010 is a prototype of the BK-0010 computer. Only a few
+units were ever produced. You can see it on display at the corporate museums of
+Angstrem and Sitronics.
 
-Until ~1980, NII TT processors and microcontrollers had their own command set. 
-Probably the computer "Electronica NT-8010" uses a microcontroller K1801VE1 as
-a central processor. The K1801VE1 microcontroller has a command set ENC-80T.
-The microcontroller has 2 kilobytes ROM and 256 bytes RAM. It is interesting
-that microcontroller has a 16 bit multiplication command.
+Up until around 1980, processors and microcontrollers developed by NIITT
+(Scientific Research Institute of Precision Technology) used their own
+proprietary instruction set. The Elektronika NC-8010 likely uses the K1801VE1
+microcontroller as its central processor. It features the ENTs-80T instruction
+set, with 2 KB of ROM and 256 bytes of RAM built right onto the chip.
+Interestingly, its instruction set includes a hardware multiplication command
+for 16-bit numbers.
 
-After ~1980, the "Research Institute of Precision Technologies" switched to
-the PDP-11 command set. Ordered or on their own initiative, this history is
-silent. They redid 16 bit microcontroller K1801VE1 with the ENC-80T command set
-to 16 bit microprocessor K1801VM1 with PDP-11 command set. They removed ROM and
-RAM. But in the K1801VM1 microprocessor left programmable timer, similar in
-function to timers of any microcontroller. For example, it can count the
-pulses coming to the processor pin.
+Around 1980, NIITT switched to the PDP-11 instruction set—whether by official
+order or on their own initiative, history doesn't say. The engineers redesigned
+the 16-bit K1801VE1 microcontroller (with the ENTs-80T architecture) into the
+16-bit K1801VM1 microprocessor running the PDP-11 instruction set. They stripped
+out the built-in ROM and RAM, but kept a programmable timer inside the K1801VM1
+that works just like the timer in a typical microcontroller. For example, it
+can count pulses arriving at one of the CPU's pins.
 
-The BK0010 computer uses the new K1801VM1 microprocessor.
+The BK-0010 computer already uses this newer K1801VM1 microprocessor.
+
