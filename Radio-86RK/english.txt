@@ -32,7 +32,7 @@ and the user see a black screen.
 A little later, many factories decided to produce this computer. Moreover, they
 were released in different cases with different keyboards and under different
 names: Radio 86RK, Krista, Partner 01.01, Microsha, Electronica KR, Spectr 001,
-Micko 88, Geofit, Elix-89, Quantor BK, Apogey BK01, Alfa BK ... Some computers
+Micro 88, Geofit, Elix-89, Quantor BK, Apogey BK01, Alfa BK ... Some computers
 were significantly expanded, for example, 56 kB of RAM, a three-channel sound
 generator were installed in Apogey BK01C, color was added and a 192×128
 pseudographic mode was added (against 128×62 for the original computer). Most of

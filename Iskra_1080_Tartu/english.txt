@@ -1,6 +1,6 @@
 Iskra 1080 Tartu
 
-Year	1990
+Year	≤1990
 RAM	64 KB
 ROM	20 KB
 CPU	K580VM80A 2.2 MHz

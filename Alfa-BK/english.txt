@@ -11,5 +11,5 @@ Group	Radio-86RK
 The Alfa-BK is a Radio-86RK clone featuring 32 KB of RAM inside a heavy-duty
 3 mm steel case—the case alone weighs 5 kg. It uses an ultra-simple membrane
 keyboard made of a couple of film layers glued directly onto a PCB; pressing
-the film down against the board closes the contact. Even 25 years later,
+the film down against the board closes the contact. Even 35 years later,
 the keyboard works flawlessly.

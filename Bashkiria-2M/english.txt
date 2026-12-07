@@ -31,4 +31,4 @@ shipped with an external ROM cartridge, which usually contained a BASIC
 interpreter. The teacher's computer came with an external floppy disk
 controller. Connecting this controller to the student machine was impossible
 without modification, as not all the required signals were routed to its
-expansion port..
+expansion port.

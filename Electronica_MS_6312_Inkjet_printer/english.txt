@@ -5,7 +5,7 @@ Year	≤1991
 Elektronica MS6312 is a Soviet inkjet printer. Cartridge with liquid ink is used
 in inkjet printers. Ink is pushing out of the cartridge on the paper sheet. In
 this printer, pushing occurs due to fast heating ink. A tiny part of the ink is
-heated and the wapour push emitted a tiny drop of ink on a sheet of paper. This
+heated and the vapour push emitted a tiny drop of ink on a sheet of paper. This
 printing principle is quieter, faster and better quality than dot matrix
 printers.
 

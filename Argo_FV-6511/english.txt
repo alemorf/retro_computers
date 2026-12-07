@@ -15,7 +15,7 @@ damaged tape and dont use them. Argo uses the Z80 processor and this computer
 can run programs for the "ZX Spectrum 48" computer. Argo has 128 kilobytes of
 RAM, but it can't run programs for the ZX Spectrum 128. Argo's video adapter
 is built on the i8275 chip, on the same chip that built the Radio 86RK computer.
-Agro has a hardware text video mode 80x25x16 with variable character generator.
+Argo has a hardware text video mode 80x25x16 with variable character generator.
 Argo has 640x200x8, 320x200x16 graphics video modes. And it's all about the same
 computer.
 

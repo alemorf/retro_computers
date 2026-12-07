@@ -6,7 +6,7 @@ ROM	16 KB
 CPU	Z80 3.5 MHz
 Graph	256x192x15
 In ROM	Basic
-Group	ZX Spectrum 48
+Group	ZX Spectrum
 
 "Gamma," "Gamma Gaming Complex," or "Processor" is a Soviet ZX Spectrum
 48-compatible computer. It was produced at the "Processor" factory in Voronezh.
