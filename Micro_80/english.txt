@@ -4,6 +4,6 @@ Year	1983
 RAM	64 KB
 ROM	2 KB
 CPU	K580VM80A 2.5 MHz
-Text	64x32 16 colors
+Text	64x32x16
 
 TODO
