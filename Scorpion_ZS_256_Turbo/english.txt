@@ -7,6 +7,6 @@ CPU	Z80 7 MHz
 Graph	256x192x15
 Sound	AY-3-8910
 In ROM	Basic
-Group	ZX Spectrum 128
+Group	ZX Spectrum
 
 TODO

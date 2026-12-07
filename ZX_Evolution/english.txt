@@ -8,6 +8,6 @@ Graph	640x200x16, 320x200x16, 256x192x15, 64 colors palette, VGA
 Text	80x25x16
 Sound	AY-3-8910, Covox
 In ROM	Basic
-Group	ZX Spectrum 128
+Group	ZX Spectrum
 
 TODO
