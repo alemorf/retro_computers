@@ -26,8 +26,7 @@ of a floppy drive. T is Tape.
 
 For this computer, a special tape recorder is needed, in which rewind, playback
 and recording can be activated by an electrical signal. The authors of the
-computer advise the Mayak-231 tape recorder and its later modifications. I
-bought an Orel-101-1 tape recorder for this computer.
+computer advise the Mayak-231 tape recorder and its later modifications.
 
 The first time you use a cassette, you must format it. During the formatting of
 the cassette, the computer writes marks on the cassette containing sector
