@@ -11,7 +11,7 @@ Group	BK-0010
 BK0010 is a Soviet school and home computer. Developed by NPO "Scientific
 Center”, now it is Sitronics. This computer uses Soviet 16 bit processor 
 KR1801VM1 of their own design. The processor has no foreign analogues, but using
-the PDP11 command set, which was developed by DEC corrporation. But this does
+the PDP11 command set, which was developed by DEC corporation. But this does
 not mean that the processor is not Soviet. I'll give you an analogy. AMD
 releases processors with an instruction set developed by Intel.
 
@@ -24,7 +24,7 @@ the memory can be increased. The unsolvable problem was the video memory located
 in the middle of the address space (at addresses 4000h-7FFFh). The RTOS
 operating system (standard for the PDP11) and its programs required contiguous
 address space from the beginning of memory. The error is very common. 
-ZX Spectrum computer had the same address space problem, no allowing you to run
+ZX Spectrum computer had the same address space problem, not allowing you to run
 the CP/M operating system.
 
 The keyboard of the BK0010 is not comfortable, but it is cheap and maintainable.

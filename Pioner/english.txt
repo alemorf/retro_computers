@@ -14,7 +14,7 @@ In the factory configuration, computer has only one ROM chip of 2 kilobyte. ROM
 chip contain "Monitor, version 1". In this configuration, the computer cannot
 run most programs. The PCB has places for 4 additional ROM chips. I added 2 more
 ROM chips and flashed "Monitor, version 2 ". For some reason, the CS signal was
-not connected to the additional ROMs, so I added two wires. Aftar the computer
+not connected to the additional ROMs, so I added two wires. After the computer
 can run all programs.
 
 In the factory configuration, the keyboard (matrix of keys, key codes) does not
