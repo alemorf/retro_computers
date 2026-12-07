@@ -1,6 +1,6 @@
 Electronica MS6313
 
-Year	≤1991
+Year	1990
 
 The "Elektronika MS 6313" is a Soviet 9-pin dot matrix printer developed by the
 Mercury Design Bureau in Smolensk (hence the name of its signature built-in

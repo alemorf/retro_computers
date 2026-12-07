@@ -1,14 +1,15 @@
-Micro 88
+Mikro-88
 
-Year	≤1989
+Year	1989
 RAM	32 KB
 ROM	2 KB
 CPU	K580VM80A 1.7 MHz
-Text	64x25x2
+Text	64x25x2, 64x31x2
 Graph	128x62x2
 Group	Radio-86RK
 
-This is a standard "Radio 86RK" computer. This is a computer with very modest
-capabilities. It hasn't graphics, only black and white text mode with no
-lowercase letters. But here is how it is qualitatively assembled, one feast for
-the eyes.
+Mikro-88 is a standard Radio-86RK computer with the modest capabilities typical
+of this platform. There is no hardware graphics here—only a black-and-white text
+mode without lowercase letters is supported. However, how cleanly this computer
+is built is a sight to behold.
+
