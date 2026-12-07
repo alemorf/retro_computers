@@ -1,5 +1,104 @@
-Crystall 2
+Kristall-2
 
 Year	1987
+RAM	60 KB
+ROM	2 KB
+CPU	K580VM80A 2 MHz
+Text	64x32x2
 
-TODO
+"Kristall-2" is a Soviet DIY computer developed in 1987 by V. P. Sugonyako
+(UV3DED), one of the authors of the legendary Micro-80 and Orion-128
+computers. The Kristall-2 is a connecting link between these two machines.
+
+The computer was developed in collaboration with A. S. Vinogradov and was
+demonstrated at the All-Union Radio Exhibition. In terms of circuit design,
+the Kristall-2 largely follows the Micro-80, but thanks to the more advanced
+components available at the time, its circuit became significantly simpler.
+At the same time, the concept of a quasi-disk and a proprietary disk
+operating system is reminiscent of the Orion-128.
+
+At power-on, the computer displays the following greeting:
+ КРИСТАЛЛ-С
+ *SVP-1987*
+
+The computer uses a black-and-white text video adapter with a resolution of
+64×32 and a character cell size of 6×8. The video adapter is built from
+simple logic chips. The character generator is stored in ROM: it uses the
+Micro-80 character generator with a modified SP character (code 1Eh) — the
+cursor image is placed in its slot. The video adapter has its own 2 KB of
+static memory, accessible for reading and writing at addresses E800–EFFF
+(the Micro-80 did not support reading from video memory). When the processor
+writes to video memory, black noise appears on the screen. The video adapter
+does not support cursor display or character cell inversion (the Micro-80
+did). Unlike the Radio-86RK computers, the screen does not turn off when
+loading from a cassette recorder.
+
+The KR580VV55 chip is used as the keyboard controller. The keyboard is
+electrically and programmatically compatible with the Micro-80, the
+Radio-86RK and similar computers, but the I/O port address of the keyboard
+differs from that of the Micro-80, so the Micro-80 firmware does not work on
+this computer.
+
+There is a lot of unused space at the end of this computer's firmware.
+
+Sound output is done through interrupt enabling — via the INTE line, as in
+the Radio-86RK.
+
+Cassette loading and saving are handled through the KR580VV55 ports. There
+are no analog-to-TTL or TTL-to-analog converters on the main board. The
+computer uses its own cassette recording format (though it also supports the
+RK-86 format). Its own format differs from the RK-86 format in that the
+program name is displayed during loading. The program name may include
+screen-clearing and cursor-moving characters. The computer can automatically
+detect the recording speed of the cassette recorder and load the program
+correctly.
+
+The BASIC programming language for the Micro-80 is compatible with this
+computer.
+
+The computer is divided into five modules:
+
+* Main module. Clock generator, CPU, video adapter with 2 KB of static
+RAM, keyboard controller, 2 KB ROM containing the Monitor program, and 1 KB
+of static RAM.
+
+* RAM and ROM module. 58 KB of RAM in the processor's address space.
+Another 64 KB of RAM + 32 KB of ROM accessible via I/O ports. Uses 64
+K565RU3 chips.
+
+* Quasi-disk module. Identical to the previous one. Uses the same
+printed circuit board, but now all memory is accessed through ports. Uses
+64 K565RU3 chips.
+
+* Interface module. KR580VI53 (timer), KR580VV51 (serial port), 2×
+KR580VV55 (two parallel ports).
+
+* Debug module. A simplified version of the Micro-80 debug module.
+
+The main module is a complete, self-contained and functional unit. Only the
+schematic of the main module is available in the documentation. Moreover, the
+authors themselves never had these modules: they had a module with 16 KB of
+RAM and a VI53 timer.
+
+Most of the documentation is devoted to the Delta-A operating system. This
+operating system works with the quasi-disk. No dump of this system exists in
+the documentation (or in my collection).
+
+Firmware versions:
+
+* 1987 — the original firmware.
+
+* 2012-05-28 — fixed a bug in character deletion in the console (previously
+a character with code 3 was output instead of 8). For compatibility with
+RK-86 programs, added support for the ESC sequence that sets the cursor
+position, as well as a new X directive that turns the cursor display off and
+on.
+
+* 2012-05-29 — implemented all enhancements for compatibility with RK-86
+programs. Added support for all RK-86 entry points except the cassette
+loading function (F824): calling it reboots the computer. Fixed the character
+output function (F809) — previously it corrupted register A. Added sound
+support: the computer now beeps when a character with code 7 is sent to the
+console. On screen clear (sending code 1Fh to the console), the cursor is
+set to the top-left position.
+
