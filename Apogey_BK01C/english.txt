@@ -1,8 +1,8 @@
 Apogey BK01C
 
 Year	1988
-RAM	52 kB
-ROM	4 kB
+RAM	52 KB
+ROM	4 KB
 CPU	K580VM80A 1.7 MHz
 Text	64x25x8
 Graph	192x102x8

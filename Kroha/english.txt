@@ -1,8 +1,8 @@
 Kroha
 
 Year	1990
-RAM	2 kB
-CPU	i8080 2 MHz
+RAM	2 KB
+CPU	K580VM80A 2 MHz
 Text	48x32x2
 
 "Kroha" is a computer with a joystick instead of a keyboard. Programs for this

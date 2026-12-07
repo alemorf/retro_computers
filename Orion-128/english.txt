@@ -1,9 +1,9 @@
 Orion 128
 
 Year	1990
-RAM	128 - 256 kB
-ROM	2 kB
-CPU	i8080 2.5 MHz
+RAM	128 - 256 KB
+ROM	2 KB
+CPU	K580VM80A 2.5 MHz
 Graph	384x256x16
 
 "Orion 128" is a simple Soviet computer for self-assembly. Circuit of this 

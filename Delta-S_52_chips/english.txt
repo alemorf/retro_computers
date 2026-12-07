@@ -1,8 +1,8 @@
 Delta S 52 chips
 
 Year	1989
-RAM	48 kB
-ROM	16 kB
+RAM	48 KB
+ROM	16 KB
 CPU	Z80 3.5 MHz
 Graph	256x192x15
 In ROM	Basic

@@ -1,8 +1,8 @@
 Pravetz 8D
 
 Year	≤1986
-RAM	48 kB
-ROM	16 kB
+RAM	48 KB
+ROM	16 KB
 CPU	6502 1 MHz
 Graph	240x200x8
 Sound	AY-3-8910

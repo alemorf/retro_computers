@@ -1,9 +1,9 @@
 Ocean 240
 
 Year	1982
-RAM	128 - 320 kB
-ROM	16 kB
-CPU	i8080 2.4 MHz
+RAM	128 - 320 KB
+ROM	16 KB
+CPU	K580VM80A 2.4 MHz
 Ports	Printer, RS232, 24 GPIO, tape, monitor, floppy
 Graph	512x256x2, 256x256x4 palette 8 colors
 

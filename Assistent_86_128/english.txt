@@ -1,12 +1,12 @@
 Assistent 86 128
 
 Year	1988
-RAM	128 - 1024 kB
-ROM	48 kB
-CPU	i8086 4.7 MHz
+RAM	128 - 1024 KB
+ROM	48 KB
+CPU	K1810VM86 4.7 MHz
 Graph	320x200x4, 640x200x2
 Text	40x25x16, 80x25x16
-Sound	i8253
+Sound	K580VI53
 Group	IBM PC
 
 Assistant 86 128 is an IBM PC-compatible Soviet home computer. All computer

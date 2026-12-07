@@ -1,8 +1,8 @@
 Lvov PK-01
 
 Year	1986
-RAM	64 kB
-ROM	16 kB
+RAM	64 KB
+ROM	16 KB
 CPU	K580VM80A 2.2 MHz
 Graph	256x256x4, 8 colors palette
 In ROM	Basic

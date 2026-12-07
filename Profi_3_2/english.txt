@@ -1,8 +1,8 @@
 Profi 3.2
 
 Year	1991
-RAM	512 - 1024 kB
-ROM	64 kB
+RAM	512 - 1024 KB
+ROM	64 KB
 CPU	Z80 7 MHz
 Graph	256x192x15, 512x240x2
 Group	ZX Spectrum 128

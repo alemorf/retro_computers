@@ -1,7 +1,7 @@
 Electronica NC-8010
 
 Year	≤1981
-RAM	32 kB
+RAM	32 KB
 CPU	K1801VE1
 Graph	512x256x2
 Group	BK-0010

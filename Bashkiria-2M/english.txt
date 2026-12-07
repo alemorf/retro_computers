@@ -1,9 +1,9 @@
 Bashkiria-2M
 
 Year	1989
-RAM	128 kB
-ROM	8 kB
-CPU	К580ВМ80А 2 MHz
+RAM	128 KB
+ROM	8 KB
+CPU	K580VM80A 2 MHz
 Graph	384x256x4, palette 64 colors
 
 The computer was developed at the Bashkir Scientific and Production Association

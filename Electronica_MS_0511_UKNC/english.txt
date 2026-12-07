@@ -1,8 +1,8 @@
 Electronica MS0511 UKNC
 
 Year	1987
-RAM	192 kB
-ROM	32 kB
+RAM	192 KB
+ROM	32 KB
 CPU	KM1801VM2 8 MHz + KM1801VM2 6 MHz
 Graph	640x288x8, 53 colors palette
 Group	PDP11

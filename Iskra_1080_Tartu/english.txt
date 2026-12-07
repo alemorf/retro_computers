@@ -1,9 +1,9 @@
 Iskra 1080 Tartu
 
 Year	1990
-RAM	64 kB
-ROM	20 kB
-CPU	i8080 2.2 MHz
+RAM	64 KB
+ROM	20 KB
+CPU	K580VM80A 2.2 MHz
 Graph	768x256x2, 384x256x4, 15 colors palette
 Sound	1 bit
 In ROM	Basic, Monitor, Disassembler, CP/M BIOS for local network

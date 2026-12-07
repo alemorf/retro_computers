@@ -1,12 +1,12 @@
 Alfa-BK
 
 Year	≤1990
-RAM	32 kB
-ROM	2 kB
-CPU	К580ВМ80А 1.7 MHz
+RAM	32 KB
+ROM	2 KB
+CPU	K580VM80A 1.7 MHz
 Text	64x25x2
 Graph	128x62x2
-Group	Radio 86RK
+Group	Radio-86RK
 
 The Alfa-BK is a Radio-86RK clone featuring 32 KB of RAM inside a heavy-duty
 3 mm steel case—the case alone weighs 5 kg. It uses an ultra-simple membrane

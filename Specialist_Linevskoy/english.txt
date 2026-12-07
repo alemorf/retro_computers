@@ -1,9 +1,9 @@
 Specialist Linevskoy
 
 Year	1988
-RAM	48 kB
-ROM	2 - 16 kB
-CPU	i8080 2 MHz
+RAM	48 KB
+ROM	2 - 16 KB
+CPU	K580VM80A 2 MHz
 Graph	384x256x2, 384x256x5, 384x256x8
 Group	Specialist
 

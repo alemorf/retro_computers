@@ -1,12 +1,12 @@
 PK8010 Korvet
 
 Year	1987
-RAM	113-257 kB
-ROM	24 kB
-CPU	i8080 2.5 MHz
+RAM	113 - 257 KB
+ROM	24 KB
+CPU	K580VM80A 2.5 MHz
 Graph	512x256x8, 16 colors palette
 Text	64x16x2
-Sound	i8253
+Sound	K580VI53
 In ROM	Basic
 
 TODO

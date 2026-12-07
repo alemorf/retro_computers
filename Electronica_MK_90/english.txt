@@ -1,8 +1,8 @@
 Electronica MK-90
 
 Year	1988
-RAM	16 kB
-ROM	32 kB
+RAM	16 KB
+ROM	32 KB
 CPU	KA588
 Graph	120x64x2
 In ROM	Basic

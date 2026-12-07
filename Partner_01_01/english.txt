@@ -1,12 +1,12 @@
 Partner 01.01
 
 Year	≤1990
-RAM	64 kB
-ROM	16 kB
-CPU	i8080 1.7 MHz
+RAM	64 KB
+ROM	16 KB
+CPU	K580VM80A 1.7 MHz
 Graph	128x129x2
 Text	64x25x2
-Sound	i8253
-Group	Radio 86RK
+Sound	K580VI53
+Group	Radio-86RK
 
 TODO
