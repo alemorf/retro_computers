@@ -4,7 +4,7 @@ Year	1987
 RAM	192 kB
 ROM	32 kB
 CPU	KM1801VM2 8 MHz + KM1801VM2 6 MHz
-Графика	640x288x8, 53 colors palette
+Graph	640x288x8, 53 colors palette
 Group	PDP11
 
 TODO

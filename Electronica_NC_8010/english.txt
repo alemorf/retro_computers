@@ -4,7 +4,7 @@ Year	≤1981
 RAM	32 kB
 CPU	K1801VE1
 Graph	512x256x2
-Grouph	BK-0010
+Group	BK-0010
 
 The Elektronika NC-8010 is a prototype of the BK-0010 computer. Only a few
 units were ever produced. You can see it on display at the corporate museums of
