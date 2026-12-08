@@ -9,4 +9,36 @@ Sound	AY-3-8910
 In ROM	Basic
 Group	ZX Spectrum
 
-TODO
+Around 1990, ZX Spectrum-compatible computers pushed out virtually every other
+home computer platform in the country. First, the ZX Spectrum boasted a massive
+library of software and games. Second, it was a simple and inexpensive machine
+whose clones could be built using readily available Soviet components.
+
+The most famous Soviet clone was the "Leningrad." Everyone across the country
+made it, from college students to major factories—sold as bare PCBs, assembled
+boards, or complete cased systems. Its case and keyboard could be anything at
+all; people built them out of whatever parts were on hand under one main rule:
+the cheaper, the better. The "Leningrad" was designed by Sergey Zonov, and as
+you might guess, he never saw a penny in royalties from its sales. Consequently,
+he tried to protect his next design, the "Scorpion ZS-256," from unauthorized
+cloning. In the photos below, you can see that the markings on all the ICs have
+been sanded off—that was the copy protection. A company named "Scorpion" was
+established in Saint Petersburg to sell the new machine, with the letters "ZS" in
+its name standing for the designer's initials.
+
+While the "Leningrad" ran most software made for the original ZX Spectrum 48,
+the Scorpion ZS-256 also supported ZX Spectrum 128 programs. It allowed
+connecting a floppy drive for fast loading and featured a built-in debugger
+("Shadow Service Monitor") stored in ROM. At any moment, you could halt a
+running program and inspect its execution, which greatly simplified both
+software development and cracking games or demos. On top of that, the Scorpion
+packed twice as much RAM as the top-of-the-line original ZX Spectrum 128.
+
+Later revisions of the "Scorpion" also introduced a turbo mode that doubled the
+CPU clock speed.
+
+The edge connector on the PCB was designed for expansion boards such as mouse
+controllers, hard drive interfaces, extra RAM, and sound synthesizers. Known as
+the "ZX-Bus," this slot went on to become the de facto standard across all
+post-Soviet ZX Spectrum-compatible computers.
+

@@ -9,5 +9,40 @@ Text	40x25x16, 80x25x16
 Sound	K580VI53
 Group	IBM PC
 
-TODO
+The "Elektronika MS1502" is a Soviet IBM PC XT-compatible home computer.
+However, without expansion modules, it is only half of a PC XT: it lacks a
+built-in floppy disk controller and comes with just 128 KB of RAM. Part of that
+memory is consumed by the video adapter and BIOS, leaving very little for user
+programs. You cannot use it as a full-fledged IBM PC in this state—only basic
+games under 64 KB that do not require MS-DOS will run.
+
+A floppy controller, extra RAM, and other expansion modules plug into the slots
+above the keyboard, which are essentially an ISA bus.
+
+Without a floppy drive controller, programs are loaded from a cassette tape
+recorder connected to the "MAG" port. The machine also features an "IRPR"
+(LPT) port for a printer and an "IRPS" (COM) port for connecting a modem, a
+mouse, or linking two computers together.
+
+Equipped with a floppy controller and an extra 512 KB of RAM, however, it becomes
+much closer to a true IBM PC XT—capable of running MS-DOS and even early
+versions of MS Windows.
+
+Standard IBM PC clones typically contain hundreds of components spread across
+multiple circuit boards. Thanks to custom gate-array ICs, the MS1502 fits
+everything onto a single PCB (excluding the power supply). This single board
+combines the motherboard, I/O ports, and a CGA-compatible video adapter, all
+integrated inside custom chips: KR1545XM10009, KR1545XM10012, KR1545XM10015,
+KR1545XM10031, and KR1545XM10042.
+
+This is both a blessing and a curse: if any of these proprietary chips fail,
+replacements are impossible to find, rendering the computer unrepairable—and
+this model isn't particularly known for its reliability.
+
+The MS1502 went on sale in 1991 (or possibly earlier) for 1,800 rubles, as
+reported in "Radio" magazine (No. 12, 1992). Meanwhile, the ROM bears the date
+10/05/1989.
+
+One standout feature is the keyboard—it is easily one of the nicest-feeling
+keyboards found on any Soviet computer.
 
