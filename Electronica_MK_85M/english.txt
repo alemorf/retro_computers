@@ -110,10 +110,10 @@ The computer hit store shelves in 1986.
 
 *** Sample Program: Snake ***
 
-This classic Snake game uses the MK-85's 60×7 pseudo-graphics mode. Use keys, 
-[2], [4], and [6] to steer the snake. Before running the code, note
-that DEFM 420 allocates extra array memory required to track the snake's
-body on the screen.
+This classic Snake game uses the MK-85's 60×7 pseudo-graphics mode. Use
+keys "8", "2", "4", and "6" to steer the snake. Before running the code,
+note that DEFM 420 allocates extra array memory required to track the
+snake's body on the screen.
 
 * 1 PRINT "SNAKE": DEFM 420
 * 10 VAC: G=-1: A=1: C=26: D=3: X=30: Y=3
