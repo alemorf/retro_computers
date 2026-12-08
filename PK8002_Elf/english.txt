@@ -6,6 +6,6 @@ ROM	4 KB
 CPU	K580VM80A 2.5 MHz
 Graph	512x192x2, 256x192x16, sprites, 256 colors palette
 Text	32x27x16, 64x27x2
-Sound	K580VI53 (3 channels with volume)
+Sound	K580VI53 3 channels with volume
 
 TODO

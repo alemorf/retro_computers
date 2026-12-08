@@ -1,4 +1,4 @@
-Electronica MK-85
+Elektronika MK-85
 
 Year	1986
 RAM	2 - 6 KB
@@ -6,6 +6,142 @@ ROM	16 KB
 CPU	T36VM1-2 2 MHz
 Text	12x1x2
 Graph	60x7x2
-In ROM	Basic
+In ROM	BASIC
 
-TODO
+The Elektronika MK-85 is a Soviet pocket computer equipped with a 16-bit
+PDP-11-compatible processor, a 12-character LCD screen, and built-in BASIC.
+It features 2 or 6 KB of RAM and runs for up to 220 hours on battery power.
+
+The Elektronika MK-85 went on sale in 1986 for 145 rubles. This was the very
+dawn of mass-produced home computers in the USSR: BK-0010, Radio-86RK,
+Korvet, Poisk, Vector... Yet the MK-85 cost less than any of them. It was
+with us from the very beginning and remained in production until the 2000s,
+by which time Soviet home computers had long been forgotten, replaced on
+our desks by Pentium and Celeron PCs, the internet, 3D accelerators, CDs,
+digital music, and movies.
+
+The computer runs programs in BASIC and—though unintended by the
+developers—in machine code as well. Executing custom machine code became
+possible due to a bug in the [AC] key interrupt handler. Connecting the
+MK-85 to a PC or any external peripherals is impossible, as it has no data
+ports at all. The issue wasn't the electronics: the circuit board actually
+included a spot for an external connector, it was simply left unpopulated
+at the factory and unsupported in firmware. All programs and data are typed
+in via the keyboard and stay in memory until the battery runs out.
+
+The display shows 12 characters, each formed by a 5×7 dot matrix. BASIC
+allows outputting not just digits and letters, but also custom characters
+and even graphics. However, there are gaps between the character cells, so
+displaying seamless graphics at 60×7 resolution is impossible.
+
+Inside the MK-85 is a 16-bit processor compatible with the PDP-11
+instruction set. The MK-85M model came with 6 KB of RAM, whereas the base
+MK-85 had only 2 KB. The entry-level model could be upgraded to an MK-85M
+by soldering two extra static RAM chips onto the empty pads on the board.
+The 16 KB ROM contains a calculator program, a BASIC interpreter, and a
+self-test utility. For a pocket computer, these were impressive specs—nearly
+on par with the BK-0010.
+
+The computer operates in two modes: power-saving and turbo. In power-saving
+mode, it draws up to 20 mW and runs for up to 220 hours on a single charge.
+To enter turbo mode, you need to turn on the MK-85 while holding down the
+[+] key. Naturally, this drains the battery much faster, but it boosts the
+CPU clock speed to 2 MHz—matching the desktop PCs of that era.
+
+You can launch the self-test routine from BASIC by typing TEST, though be
+warned that it wipes all data stored in RAM. Typing WHO reveals the names
+of the engineers who wrote the computer's firmware.
+
+The MK-85's circuitry is remarkably simple, consisting of just a handful of
+chips: the CPU, a chipset (keyboard controller, parallel port, address
+decoder), static RAM, ROM, and an LCD controller. In the second hardware
+revision, the CPU and chipset were merged into a single package.
+
+Special versions of the MK-85 were also produced with custom ROM firmware.
+For instance, the Elektronika MK-85B and Elektronika MK-85C replaced BASIC
+with encryption programs.
+
+*** About the Developers ***
+
+The microcomputer was designed at the Scientific Research Institute of
+Precision Technology (NII TT), now known as Angstrem. With rare exceptions,
+NII TT was the only facility in the USSR capable of producing custom CPUs
+and chips for home computers. It was also the birthplace of the popular
+16-bit DVK, BK-001x, and UKNC computers, which likewise relied on proprietary
+processors and custom integrated circuits.
+
+NII TT possessed cutting-edge technology and vast capabilities, yet had very
+little freedom. Until the 1980s, the institute built computers with its own
+proprietary architecture (NC) and original instruction sets. Around 1980,
+however, management ordered the engineers to scrap their homegrown designs
+and switch to cloning PDP-11 computers made by the American company DEC.
+
+The developers refused to simply copy foreign machines and silicon. Perhaps
+out of pride, perhaps out of ambition, or maybe because adapting existing
+hardware was simply faster. Within a remarkably short timeframe—literally a
+year—NII TT rewrote the microcode of its own processors so they could
+execute PDP-11 software.
+
+What is microcode? Put simply, most processors run on their own internal
+language made up of very primitive instructions, which acts as an emulator
+for the target architecture. For example, the x86 instruction set has a
+multiply command: one instruction performs one multiplication. Yet the 8086
+chip has no dedicated hardware multiplier block. Instead, the CPU computes
+the product via a routine—microcode—built from additions, bit shifts,
+branches, and loops. That is why an 8086 takes 118 to 133 clock cycles to
+execute a single multiplication.
+
+Because NII TT's processor wasn't originally built around the PDP-11
+instruction set and was adapted post-design, its performance lagged behind
+original DEC chips. On the bright side, the engineers managed to fit the
+entire CPU onto a single chip, whereas DEC's processor spanned multiple ICs.
+
+Then, in 1984, the developers were shown a Casio FX-700P pocket computer and
+told: "We want a Soviet-made equivalent on our desk." Orders couldn't be
+refused, and a year later a microcomputer appeared that looked identical to
+the Casio on the outside—but inside... Whether NII TT engineers felt
+ashamed of straight copying, wanted to build something of their own, or
+sought a use for their low-power CPU capable of running for days on watch
+batteries, they did everything their own way under the hood. Sitting on the
+desk was a "Soviet Casio"—even its BASIC was so similar you could use the
+Japanese manual. Inside, however, it ran on custom Soviet ICs and a
+power-efficient 16-bit processor with the imposed PDP-11 instruction set.
+The computer hit store shelves in 1986.
+
+*** Sample Program: Snake ***
+
+This classic Snake game uses the MK-85's 60×7 pseudo-graphics mode. Use keys, 
+[2], [4], and [6] to steer the snake. Before running the code, note
+that DEFM 420 allocates extra array memory required to track the snake's
+body on the screen.
+
+* 1 PRINT "SNAKE": DEFM 420
+* 10 VAC: G=-1: A=1: C=26: D=3: X=30: Y=3
+* 20 FOR I=0 TO 4: DRAW 26+I,3: Z(206+I)=A: NEXT I:
+* 30 G=G+1
+* 40 E=INT(RAN#*59): F=INT(RAN#*6): IF Z(E+60*F)>0 THEN 40
+* 50 DRAW E,F
+* 60 GOTO 55+A*10
+* 65 X=X+1: IF X=60 THEN 500
+* 67 GOTO 100
+* 75 Y=Y+1: IF Y=7 THEN 500
+* 77 GOTO 100
+* 85 X=X-1: IF X=-1 THEN 500
+* 87 GOTO 100
+* 95 Y=Y-1: IF Y=-1 THEN 500
+* 100 IF Z(X+60*Y)>0 THEN 500
+* 110 DRAW X,Y
+* 120 B=ASCIKEY: IF B=50; IF A≠2; A=4
+* 130 IF B=54; IF A≠3; A=1
+* 140 IF B=56; IF A≠4; A=2
+* 150 IF B=52; IF A≠1; A=3
+* 155 Z(X+60*Y)=A
+* 160 IF X=E; IF Y=F THEN 30
+* 170 DRAWC C,D: H=C+60*D: GOTO 170+Z(H)*10
+* 180 Z(H)=0: C=C+1: GOTO 60
+* 190 Z(H)=0: D=D+1: GOTO 60
+* 200 Z(H)=0: C=C-1: GOTO 60
+* 210 Z(H)=0: D=D-1: GOTO 60
+* 500 PRINT "Game over. score-";G
+* 510 INPUT "Repeat",$:IF $="Y" THEN 10
+* 520 DEFM 0
