@@ -6,7 +6,38 @@ ROM	32 KB
 CPU	Z80 3.5 MHz
 Graph	256x192x15
 Sound	AY-3-8910
-In ROM	Basic
+In ROM	Basic, TR-DOS
 Group	ZX Spectrum
 
-TODO
+The "Pentagon 128" became the de facto standard for ZX Spectrum-compatible
+computers across the USSR and the CIS. Virtually all local games and demoscene
+productions were—and still are—written either for the "ZX Spectrum 48K" or the
+"Pentagon 128."
+
+At least, that is what I was told by developers who continue writing software
+for this machine in the 2020s. Nowadays, people also develop for more modern
+Spectrum compatibles, such as the Russian "ZX Evolution" or the foreign "ZX
+Spectrum Next"—so the choice is yours.
+
+The "Pentagon 128" can do everything the original ZX Spectrum 128 could, while
+also featuring a built-in Beta Disk Interface floppy controller and running
+slightly faster than the original.
+
+Early board revisions of the "Pentagon 128" had no dedicated spot for the
+AY-3-8910 sound chip, requiring a separate daughterboard. On my 2017 reproduction
+PCB, however, the sound synthesizer is integrated right onto the mainboard.
+
+There was never a standardized case for the "Pentagon 128"—it was usually just
+an arbitrary box hiding the horror inside, making it impossible to identify
+from the outside. You recognize a "Pentagon 128" not by its case or keyboard,
+but by its printed circuit board.
+
+In my personal opinion, the "Pentagon 128" is the logical culmination of Soviet
+DIY home computers: "Micro 80," "Radio-86RK," "Specialist," "Orion 128,"
+"Leningrad," and "Pentagon 128."
+
+I consider this board the best-looking one because it uses SMD decoupling
+capacitors mounted on the underside. From the top, the PCB looks completely
+authentic—the capacitors don't clutter the view, remain invisible, and cannot
+short anything out.
+
