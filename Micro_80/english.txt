@@ -1,4 +1,4 @@
-Micro 80
+Micro-80
 
 Year	1983
 RAM	64 KB
