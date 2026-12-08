@@ -58,7 +58,7 @@ drive, replacing it, for example, with a game.
 
 MS DOS only supports 5.25" 360 kB floppy disks. If you connect a newer 80-track
 drive instead of a 40-track drive to your computer and load the 800.com driver,
-then the same 360 ​​kB floppy disks can be formatted on 800 kB. It 800 kB floppies
+then the same 360 kB floppy disks can be formatted on 800 kB. It 800 kB floppies
 can be read and write on a big computer.
 
 In general, this is a full-fledged IBM PC, a little faster than the original and
