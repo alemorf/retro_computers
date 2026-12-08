@@ -5,7 +5,7 @@ RAM	64 KB
 ROM	8 KB
 CPU	K580VM80A, 2.5 MHz
 Graph	512×256×4, 256×256×16
-Sound	K580VI53 ×3
+Sound	K580VI53 3 channels
 Group	Vector 06C
 
 The Vector Start is a Soviet home computer, partially compatible with the

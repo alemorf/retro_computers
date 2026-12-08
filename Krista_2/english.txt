@@ -5,7 +5,7 @@ RAM	64 KB
 ROM	0.5 KB
 CPU	K580VM80A 2.5 MHz
 Graph	1024x256x2, 512x256x4, 256x256x16
-Sound	K580VI53 x3
+Sound	K580VI53 3 channels
 Group	Vector 06C
 
 Krista 2 is a Soviet home computer. This computer is partially compatible with
