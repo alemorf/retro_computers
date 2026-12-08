@@ -5,34 +5,34 @@ RAM	2 KB
 CPU	K580VM80A 2 MHz
 Text	48x32x2
 
-"Kroha" is a computer with a joystick instead of a keyboard. Programs for this
-computer are stored in removable ROM.
+The "Kroha" is a computer with a joystick instead of a keyboard, storing its
+programs on removable ROMs. Such devices are commonly called game consoles.
 
-The circuit of this computer is similar to the "Specialist" computer. The main
-difference from the computer "Specialist" is that in "Kroha" is implemented a
-text video adapter, not a graphic one. Screen size 48x32 characters. All
-characters are black and white. The character generator contains 256 characters.
-The ROM of the character generator is installed on a replaceable PCB, a
-cartridge. The use of two removable ROMs, for the program and for graphics
-(characters), is very similar to the Nintendo Entertainment System.
+The Kroha's circuitry resembles the "Specialist," with the main difference
+being a text-only video adapter instead of a graphical one. The screen
+resolution is 48×32 characters, all monochrome. The character generator holds
+256 glyphs, and its ROM is mounted on a replaceable PCB—a cartridge. Using
+two separate ROM chips on the cartridge—one for program code and one for
+graphics (characters)—closely resembles the Dendy (Nintendo Entertainment
+System).
 
-Only one cartridge was produced for this computer. It contained games: Wall,
-Tetris, Caterpillar, Balls, Air Defense.
+Only one cartridge was ever released for the Kroha. It contained five games:
+Wall, Tetris, Caterpillar, Balls, and Air Defense.
 
-In Kroha, the video frame sync is connected to a processor interrupt. A static
-memory is used, the information in which is stored after the power is turned off
-thanks to a galvanic cell. There are only 2048 bytes of RAM, of which 1536 bytes
-are used by video, and only 512 bytes remain for the programmer.
+In the Kroha, the video vertical sync pulse is wired to a CPU interrupt—a
+feature the Specialist lacked and sorely needed. The system uses static RAM
+backed by a battery to retain data after power-off. There are only 2,048 bytes
+of RAM in total: 1,536 bytes are used by video memory, leaving just 512 bytes
+for the programmer.
 
-From the author of the computer, Caro:
+From the computer's creator, caro:
 
 There was a period in my life when I worked at SKB Kontur. That's when I
-developed this set-up box "Kroha". We then sat on the territory of the
-Technosvyaz plant, which was supposed to assemble these devices for conversion
-(law of transition to a market economy). We made about 200 pieces. It did not
-get into the stores. It went to the workers of the plant and the SKB Kontur.
-The main problem of course - the lack of games.
+designed this little console called "Kroha." At the time, we were based on
+the premises of the Tekhnosvyaz plant, which was supposed to assemble these
+machines as part of military conversion. However, only about 200 units were
+made, and they never reached stores—they were distributed among workers at
+the plant and SKB Kontur. The main problem, of course, was the lack of games.
 
 The photos were sent to me by Dmitry [Newbilius] Moiseev. I don't have this
 computer.
-
