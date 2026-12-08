@@ -4,8 +4,9 @@ Year	1988
 RAM	52 KB
 ROM	4 KB
 CPU	K580VM80A 1.7 MHz
-Text	64x25x8
+Text	64x25x8, 64x31x8
 Graph	192x102x8
+Sound	K580VI53 3 channels
 Group	Radio-86RK
 
 The Apogey BK-01 is a Soviet home computer, an improved version of the

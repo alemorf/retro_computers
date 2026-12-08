@@ -18,9 +18,9 @@ leaving ink on the sheet. Sometimes dry-dye plastic tapes are used, but the
 essence it doesn't change. It's slow, noisy and poor quality. But at that time
 many people who use computers could not even imagine that there are other
 printers. Quieter and faster. Printers that can be lifted with one hand. Like
-the "Electronics MS6312" printer.
+the "Electronica MS6312" printer.
 
-The Electronics MS6312 printer uses a Soviet print head. Such head is no longer
+The Electronica MS6312 printer uses a Soviet print head. Such head is no longer
 available for sale. But we must praise the engineers, because fastening and
 contacts of the Soviet head are fully compatible with the imported head
 HP51604A. This head can still be found in stores. The imported head is higher

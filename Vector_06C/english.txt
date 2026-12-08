@@ -5,7 +5,7 @@ RAM	64 - 320 KB
 ROM	0.5 KB
 CPU	K580VM80A 3 MHz
 Graph	512x256x4, 256x256x16, 256 colors palette
-Sound	K580VI53 x3
+Sound	K580VI53 3 channels
 Group	Vector 06C
 
 TODO
