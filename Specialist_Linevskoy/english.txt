@@ -7,4 +7,15 @@ CPU	K580VM80A 2 MHz
 Graph	384x256x2, 384x256x5, 384x256x8
 Group	Specialist
 
-TODO
+This printed circuit board is known as the "Linevskoy" after the settlement of
+Linevo in the Novosibirsk region, where a local cooperative designed and
+manufactured these boards starting in 1988.
+
+The "Specialist" is a Soviet DIY home computer. It first appeared as schematics,
+PCB layouts, and hex dumps in the magazine "Modelist-Konstruktor" (No. 2, 1987)
+for electronics hobbyists to build themselves. A little later, factories,
+cooperatives, and institutes began producing their own variants of the
+"Specialist."
+
+More information can be found in the Specialist folder.
+
