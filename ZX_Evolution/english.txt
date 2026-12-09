@@ -12,8 +12,8 @@ Group	ZX Spectrum
 
 The "ZX Evolution" is a computer for those tired of dealing with aging hardware
 falling apart. It is still a retro computer at heart, just built from slightly
-more modern components. It is compatible with the ZX Spectrum 128, Pentagon
-128, "ATM Turbo," Scorpion, and more.
+more modern components. It is compatible with the ZX Spectrum 128, "Pentagon
+128," "Scorpion ZS-256," "ATM Turbo," and more.
 
 Designed in 2009, it features a genuine Z80 CPU, a real AY-3-8910 sound chip,
 and an authentic KR1818VG93 floppy controller. This ensures compatibility and
@@ -24,7 +24,7 @@ During development, special care was taken to achieve 100% cycle-accurate
 FPGA timing compatibility with the classic "Pentagon 128," allowing the most
 demanding demoscene multicolor and border effects to run without glitches.
 
-At the FPGA and ATmega128 microcontroller level, the ZX Evolution intercepts
+At the FPGA and ATmega128 microcontroller level, the "ZX Evolution" intercepts
 accesses to the VG93 floppy controller ports and the tape input. As a result,
 games and demos run seamlessly from .trd, .scl, .tap, and .tzx disk and tape
 images.
@@ -41,7 +41,7 @@ ATmega128 firmware, and Verilog FPGA source code—was released as open source
 from the start. The machine was created by Vadim Akimov (LVD), Roman Chunin
 (CHRV), Dmitry Dmitriev (DDP), and Vyacheslav Savenkov (Savelij).
 
-Several firmware configurations exist for the ZX Evolution, including cores
+Several firmware configurations exist for the "ZX Evolution," including cores
 with hardware graphics acceleration, sprites, and expanded color modes. The
 TS-Config core supports 360×288×256 modes and a 32,768-color palette.
 
