@@ -9,4 +9,32 @@ Sound	AY-3-8910
 In ROM	Basic
 Group	MSX2
 
-TODO
+The "Yamaha YIS-503IIIR" is a Japanese MSX2-standard home computer that was
+supplied to Soviet schools, much to the delight of schoolchildren. How did that
+happen? The country's leadership decided to buy the best computer in the world
+for schools—and why not? This turned out to be the best one.
+
+At first, the Soviet Union purchased the model with less memory, the Yamaha
+YIS-503IIR, and later moved on to the III. For the teacher's workstation, a
+more powerful model, the Yamaha YIS-805/128R, was bought, equipped with one or
+even two 3.5-inch floppy drives.
+
+This computer stands apart from all other machines of its era thanks to its
+gorgeous graphics: 256×212 in 256 colors or 512×212 in 16 colors. And it was
+released back in 1985! On the IBM PC and ZX Spectrum, graphics at the time were
+"slightly" worse. Furthermore, the vertical resolution can be doubled to 424
+lines, though it uses interlaced scanning instead of progressive, causing
+noticeable screen flicker. It also features hardware graphics acceleration and
+sprites.
+
+The computer has plenty of memory. From the factory, my unit came with 256 KB:
+128 KB of main RAM plus 128 KB of video RAM. I upgraded the main RAM to 384 KB,
+and some acquaintances expanded theirs all the way to 4 MB. The RAM sits on a
+separate daughterboard, making it easy to swap out.
+
+Sound is handled by the familiar AY-3-8910 chip.
+
+This machine runs the MSX-DOS operating system written by Microsoft. Running it
+requires a floppy disk controller or another storage controller with a drive. I
+bought a "SUNRISE IDE for MSX2 by MAXIOL" controller.
+
