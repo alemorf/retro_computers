@@ -1,36 +1,42 @@
-Electronica MS6312
+Electronica MS 6312
 
-Year	≤1991
+Year	1991
 
-Elektronica MS6312 is a Soviet inkjet printer. Cartridge with liquid ink is used
-in inkjet printers. Ink is pushing out of the cartridge on the paper sheet. In
-this printer, pushing occurs due to fast heating ink. A tiny part of the ink is
-heated and the vapour push emitted a tiny drop of ink on a sheet of paper. This
-printing principle is quieter, faster and better quality than dot matrix
+The "Electronica MS 6312" is a Soviet inkjet printer. Inkjet printers use a
+reservoir of liquid ink that is sprayed onto a sheet of paper. In this printer,
+ejection is triggered by rapid heating: a tiny portion of ink is heated until
+expanding gases propel a microscopic droplet onto the page. This printing
+method is quieter, faster, and produces better quality than dot-matrix
 printers.
 
-In the late 80s, dot matrix printer was a dream. Matrix and inkjet printers are
-very similar. In these printers, the print head moves left and right on a sheet
-of paper, slowly drawing letters and pictures. Matrix printers use an ink
-ribbon. Metal needles hit the tape dozens of times per second. The needles are
-pressed ink ribbon to a sheet of paper. They squeeze the ink out of the tape,
-leaving ink on the sheet. Sometimes dry-dye plastic tapes are used, but the
-essence it doesn't change. It's slow, noisy and poor quality. But at that time
-many people who use computers could not even imagine that there are other
-printers. Quieter and faster. Printers that can be lifted with one hand. Like
-the "Electronica MS6312" printer.
+In the late 1980s, a dot-matrix printer was the ultimate dream. Dot-matrix and
+inkjet printers share a similar design: in both, the print head moves left and
+right across the paper, steadily drawing characters and graphics. Dot-matrix
+printers use an ink ribbon—usually fabric soaked in ink. Metal pins strike the
+ribbon dozens of times per second, pressing it against the paper to squeeze out
+ink and leave dots. Plastic ribbons with dry pigment are sometimes used, but
+the principle remains the same: slow, noisy, and low-quality output. Yet back
+then, many computer users couldn't even imagine quieter and faster devices—
+printers light enough to lift with one hand, like the "Electronica MS 6312."
+Most people had never even seen a dot-matrix printer and still relied on
+typewriters.
 
-The Electronica MS6312 printer uses a Soviet print head. Such head is no longer
-available for sale. But we must praise the engineers, because fastening and
-contacts of the Soviet head are fully compatible with the imported head
-HP51604A. This head can still be found in stores. The imported head is higher
-supply voltage, so you need to replace the zener diode on the printer PCB. It
-described in the instructions for the printer.
+The "Electronica MS 6312" uses a Soviet print head that can no longer be found
+for sale. However, the engineers deserve credit: its mounting and pinout match
+the Western HP 51604A and HP 92261A cartridges, which are still available. The
+imported print head requires a higher supply voltage, so to use it, you must
+raise the voltage from 18 V to 24 V by replacing the KS162A Zener diode with a
+D814D.
 
-The PCB contains a standard circuit based on the KR580VM80A (i8080)
-microprocessor. Each KR580VV55A (i8255) chip is a 24-bit parallel port, that is,
-a GPIO. Chip KR573RU10 (HM6516-9) is 2 kilobytes of RAM. White chip KR573RF4A
-(2764) is 8 kilobytes of ROM. This is where the printer program is stored. The
-small KR580GF24 (i8224) is a master clock. All together it's almost ATMega8 
-microcontroller. The remaining microcircuits are current amplifiers and simple
-logics.
+The printer's mainboard is built around a classic KR580VM80A microprocessor
+design. Each KR580VV55A chip provides a 24-bit parallel port (GPIO). The
+KR573RU10 holds 2 KB of RAM, while the white ceramic KR573RF4A is an 8 KB
+EPROM storing the printer's firmware. The small KR580GF24 acts as the clock
+generator. Taken together, this setup is roughly equivalent to an ATmega8
+microcontroller, with the remaining chips serving as current drivers and glue
+logic.
+
+Thanks to its ESC/P command protocol support, the printer works with standard
+drivers from the Epson FX-80 / FX-85 / LX-800 family as well as the universal
+"Epson Compatible 9 Pin" driver.
+
