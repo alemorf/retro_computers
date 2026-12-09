@@ -1,6 +1,6 @@
 Unior FV-6506
 
-Year	≤1990
+Year	1990
 RAM	128 KB
 ROM	2 KB
 CPU	K580VM80A 2.2 MHz
@@ -8,4 +8,49 @@ Text	80x25x8
 Graph	240x120x8
 Sound	K580VI53
 
-TODO
+The "Unior FV-6506" is a Soviet home computer and an improved version of the
+"Radio-86RK." In the "Unior," the CPU clock speed was increased from 1.7 to
+2.2 MHz, RAM was expanded from 32 to 128 KB, and the text resolution was raised
+from 64×25 to 80×25 characters. It also added lowercase letters, a 240×120
+semigraphics mode, 8-color support, and three-channel sound powered by the
+KR580VI53 timer chip. The machine features an excellent keyboard, though its
+software compatibility with the original "Radio-86RK" is poor.
+
+Within a 128-character generator, the designers managed to fit both uppercase
+and lowercase Latin and Cyrillic letters. This makes the computer suitable for
+word processing—for instance, preparing documents to be sent to a printer.
+
+The "Unior" has two character generators, though only one can be active at a
+time. The first contains 128 characters (6×8 pixels each): letters, digits, and
+punctuation marks. The second holds 64 semigraphic glyphs (6×4 pixels each)—all
+possible fill combinations of a 2×3 dot grid—which form the 240×120
+semigraphics mode. Consequently, individual pixels cannot be colored
+independently; color is assigned per character cell.
+
+Unlike the "Radio-86RK," the "Unior" does not blank the screen when loading
+from or saving to cassette tape. This was achieved by handling modulation and
+demodulation in hardware via a KR580VV51 UART chip whose signal undergoes
+Manchester encoding (phase modulation).
+
+All peripheral devices are mapped into the I/O port address space rather than
+main memory.
+
+Total RAM is expanded to 128 KB, though the upper 64 KB can only be accessed
+via the DMA controller. This upper bank is typically used as a RAM disk for
+file storage.
+
+The computer runs the TCP/M-80M operating system, which treats a magnetic tape
+cassette like a floppy disk. It automatically controls the tape deck—rewinding
+the tape and engaging playback or recording as needed. TCP/M is essentially
+CP/M with a tape driver in place of a floppy controller ("T" stands for Tape).
+
+Before using a cassette for the first time, it must be formatted. During
+formatting, the computer writes sector-number markers onto the tape. When
+accessing files, the operating system reads these markers to determine where
+each sector begins and which direction to rewind the tape to reach the target
+sector.
+
+The ability to control a tape recorder is not unique—a deck can be wired to any
+computer with a parallel port. What makes this system remarkable is the TCP/M
+tape driver itself, which handles all the transport control logic.
+

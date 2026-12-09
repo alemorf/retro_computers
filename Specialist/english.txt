@@ -7,4 +7,140 @@ CPU	K580VM80A 2 MHz
 Graph	384x256x2, 384x256x5, 384x256x8
 Group	Specialist
 
-TODO
+The "Specialist" is a Soviet DIY home computer. It first appeared as
+schematics, PCB layouts, and hex dumps in the magazine "Modelist-Konstruktor"
+(No. 2, 1987) for electronics hobbyists to build themselves. A little later,
+factories, cooperatives, and institutes began producing their own variants of
+the "Specialist."
+
+The schematic of the "Specialist" was published a year after the "Radio-86RK"
+hobbyist computer. The "Specialist" contained slightly more ICs, yet fewer
+rare and expensive ones: for instance, it did not need the KR580VG75 or
+KR580VT57 chips, and it used only a single KR573RF2 ROM chip. The computer
+consists of about 26 small logic ICs (K155, K589, and K140 series), three large
+chips (KR580VM80A, KR573RF2, and KR580VV55A), and 16–24 K565RU3/RU6 memory
+chips. Instead of 24 K565RU6 chips, you could install 8 K565RU5 chips. However,
+the main difference between the "Specialist" and the "Radio-86RK" was that it
+could display true bitmapped graphics. In my personal opinion, the "Specialist"
+is the 8-bit computer with the best circuit design—best because it is simple
+and gets the absolute maximum out of the CPU.
+
+*** ROM ***
+
+After powering on or resetting the computer, a black screen displays the
+prompt "PROGRAM ?" or "ПРОГРАММА ?". The computer then waits for a program to
+load from magnetic tape.
+
+There are factory-built units equipped with only a single KR573RF2 ROM chip.
+Such a machine can only boot from cassette tape, and some software will fail to
+run on it. To fix this, a second ROM chip containing "Monitor" version 2 must
+be installed. Version 2 is the most compatible version of the Monitor with
+existing software.
+
+If a ROM with the Monitor is installed, pressing F1 (or any key from F1 to F10)
+followed by ENTER launches the Monitor. Its commands are described on separate
+pages: "Monitor version 1" and "Monitor version 2."
+
+*** Graphics ***
+
+The computer has a single native graphics mode: 384×256 in 2 colors. This is a
+very well-chosen resolution because the pixels are nearly square, it matches
+the maximum horizontal resolution of a color TV, and it allows 64 characters to
+be legibly drawn per line—plenty for comfortable text editing.
+
+Video memory is organized very simply. The byte at address 9000h encodes the
+first 8 pixels in the top scanline. The byte at 9001h encodes the first 8
+pixels in the second scanline, the byte at 9100h encodes pixels 8 through 15 in
+the first scanline, and so on. The most significant bits are on the left, and a
+set bit represents a lit pixel.
+
+A little later, a simple and ingenious hardware mod was published for the
+"Specialist" that enabled color graphics—specifically, 384×256 modes in 5 and 8
+colors. Both modes share a limitation: within each 8×1 pixel block, only two
+colors can be used, one of which must be black. The mod required adding just 6
+chips. Color graphics output was only marginally slower than monochrome, the
+address space remained unchanged, and full backward compatibility with existing
+monochrome software was preserved, making it easy to adapt monochrome programs
+to color.
+
+The principle behind this mod is straightforward: three unused bits of the
+system port become a color register. If you write the code for red into it, all
+subsequent graphics drawn to the screen will be red.
+
+In the magazine version of this expansion, software cannot read back the color
+of a pixel, which rules out scrolling a color screen using the simplest
+algorithm (copying video memory). This trade-off was made to keep the circuit
+cheap.
+
+In most computers of that era, the video adapter stalls the CPU because both
+access main RAM; whenever they try to read or write simultaneously, the CPU has
+to wait until memory is free.
+
+A defining feature of the "Specialist" is that the CPU is never slowed down by
+the video adapter. The processor runs at full speed, allowing programmers to
+calculate exact execution times down to the clock cycle.
+
+How did the "Specialist" resolve the memory contention between the video
+adapter and the CPU? The video circuitry always makes two consecutive attempts
+to read the same memory address. One of those attempts is guaranteed to succeed
+because the KR580VM80 CPU never accesses memory on two consecutive cycles.
+
+Both the CPU and memory run at 2 MHz. By making two attempts per read, the
+video adapter fetches data from RAM at an effective rate of 1 MHz. A 1 MHz read
+rate yields a horizontal resolution of 384 pixels (1 MHz / 15,625 Hz × 0.75 × 8
+= 384 pixels).
+
+With this design, horizontal screen resolution scales directly with the CPU
+clock speed. If the CPU ran at 2.5 MHz, the resolution would be 480 pixels; at
+2.66 MHz, it would be 512 pixels wide.
+
+*** Keyboard ***
+
+The "Specialist" handles its keyboard in an unusual, even provocative way. As
+is standard, the keys are wired into a matrix, yet the method used to scan this
+matrix is unique.
+
+In most other computers, voltage is driven onto the columns of the matrix while
+the rows are read to detect pressed keys (or vice versa, driving the rows and
+reading the columns). The computer sequentially outputs a "0" onto each row
+while holding all other rows at "1". Protection diodes are placed between the
+controller outputs and the rows to prevent short circuits when multiple keys
+are pressed simultaneously. Without diodes, pressing two keys at once would
+short two output pins together—connecting a "0" to a "1"—which is
+unacceptable. The matrix rows are pulled up to Vcc via resistors, so unpressed
+keys read as "1".
+
+The "Specialist," however, has no protection diodes. Instead, the key matrix is
+wired to a KR580VV55A parallel port chip, whose pins can be switched between
+input and output modes in software. When scanning the keyboard, the BIOS first
+outputs "0" on all rows and reads the columns, then outputs "0" on all columns
+and reads the rows. Because the chip only ever drives "0" onto all active
+outputs at once, short circuits are harmless. Both rows and columns are pulled
+up with resistors, so unpressed keys read as "1". In just two port reads, the
+keyboard driver identifies the pressed key.
+
+However, this scanning method cannot distinguish more than one pressed key
+unless they share the same row or column. If a programmer attempts to use the
+standard scanning method—testing each row individually to detect multi-key
+combinations—they risk damaging the computer. That is the theory; in practice,
+the KR580VV55A chip survives it.
+
+*** Expansions ***
+
+Numerous upgrades were developed for the "Specialist." Many companies expanded
+the machine in their own ways without worrying about compatibility or
+documentation, so I will only mention the most notable ones.
+
+Personally, I consider the "Orion-128" DIY computer to be the next generation of
+the "Specialist." It largely builds upon the "Specialist's" circuit design,
+adding more RAM, two graphics modes, and a faster 2.5 MHz CPU (which causes the
+picture not to fill the entire screen). The "Orion" also made it possible to
+read pixel colors from software and use color video RAM for general data
+storage, though at the cost of noticeably slower graphics rendering. There is
+no direct software compatibility between the "Specialist" and the "Orion."
+
+I have developed two expansions of my own for the "Specialist":
+
+* PS/2 keyboard adapter.
+* SD card controller.
+

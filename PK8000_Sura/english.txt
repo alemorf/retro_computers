@@ -8,4 +8,26 @@ Graph	256x192x15
 Text	40x24x15, 32x24x15
 In ROM	Basic
 
-TODO
+The "PK8000 Sura" computer was designed at the Penza Electronic Computing
+Machines Plant. It was later manufactured by various factories under the names
+"PK8000 Vesta" and "PK8000 Hobby," with no significant differences between the
+models.
+
+In Soviet schools, computer science classes featured a wide variety of machines
+used to teach children how to program in BASIC. One of those computers was the
+Japanese MSX-standard Yamaha YIS-503.
+
+The PK8000 was designed to resemble the MSX. It runs an MSX-compatible dialect
+of BASIC, and its video adapter shares the exact same screen resolution, color
+count, and similar display modes (though unlike the MSX, its video memory is
+mapped directly into main RAM and accessible to the CPU). Thanks to this, the
+PK8000 could stand in for an MSX in classrooms, using the same textbooks, BASIC
+programs, and curriculum.
+
+At the same time, the PK8000 is much simpler than an MSX: its video hardware
+lacks sprite support, the CPU is slower, and the sound capabilities are more
+basic. As a result, MSX games and software could not run on the PK8000 out of
+the box and had to be ported. The computer was used not only in schools but also
+at home, and a large library of MSX games and programs was adapted for the
+PK8000.
+

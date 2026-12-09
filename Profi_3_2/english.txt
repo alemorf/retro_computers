@@ -7,4 +7,33 @@ CPU	Z80 7 MHz
 Graph	256x192x15, 512x240x2
 Group	ZX Spectrum
 
-TODO
+The "Profi 3.2" is a "Super Spectrum" — a computer compatible with ZX Spectrum
+128, yet significantly more powerful. Its Z80 CPU can run at two clock speeds,
+3.5 MHz and 7 MHz, toggled via a switch on the rear panel. The board comes with
+512 KB of RAM, which can be expanded to 1024 KB by piggybacking extra memory
+chips on top of the existing ones. The "Profi" can page out its ROM from the
+address space, allowing it to run the CP/M operating system. The "Profi 3.2"
+supports an extended 512×240 monochrome video mode designed for comfortable
+work in CP/M applications.
+
+The later "Profi 4.x" introduced a color 512×240 video mode, allowing any two
+colors from a 16-color palette to be assigned to each 8×1 pixel block—much like
+the "Orion-128" or the "Specialist." The resulting picture looked almost like
+an IBM PC with an EGA adapter.
+
+Among its welcome features, the "Profi" boasts a well-engineered video output
+with a crisp, stable picture, as well as a floppy disk controller with a digital
+PLL, which greatly improves read reliability on worn drives and aging disks. A
+parallel port based on the KR580VV55A chip makes it easy to connect various
+peripherals. It also includes both Sinclair and Kempston joystick ports along
+with the #FF attribute port. Additionally, the PCB was designed to fit directly
+into a "BK-0010.01" case, making enclosures easy to source.
+
+The only minor drawback is that the "Profi" is not 100% compatible with the
+"Pentagon 128K." Its horizontal and vertical scan rates as well as memory
+access timings differed from those of the "Pentagon," causing some border
+effects and multicolor demos to glitch or fail to run.
+
+The computer was designed in 1991 by the Moscow-based joint venture "Kramis"
+(later "Kondor" LLP).
+

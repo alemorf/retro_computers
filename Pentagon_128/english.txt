@@ -33,7 +33,7 @@ from the outside. You recognize a "Pentagon 128" not by its case or keyboard,
 but by its printed circuit board.
 
 In my personal opinion, the "Pentagon 128" is the logical culmination of Soviet
-DIY home computers: "Micro 80," "Radio-86RK," "Specialist," "Orion 128,"
+DIY home computers: "Micro 80," "Radio-86RK," "Specialist," "Orion-128,"
 "Leningrad," and "Pentagon 128."
 
 I consider this board the best-looking one because it uses SMD decoupling
