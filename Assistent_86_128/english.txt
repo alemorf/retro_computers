@@ -1,66 +1,77 @@
 Assistent 86 128
 
 Year	1988
-RAM	128 - 1024 KB
+RAM	128–1024 KB
 ROM	48 KB
 CPU	K1810VM86 4.7 MHz
-Graph	320x200x4, 640x200x2
-Text	40x25x16, 80x25x16
+Graph	320×200×4, 640×200×2
+Text	40×25×16, 80×25×16
 Sound	K580VI53
 Group	IBM PC
 
-Assistant 86 128 is an IBM PC-compatible Soviet home computer. All computer
-PCBs are in a single case with a keyboard. Assistant 128 is the coolest and
-largest computer in this form factor in the USSR.
+The "Assistent 86 128" is an IBM PC-compatible Soviet home computer. All of its
+circuit boards are housed inside a single keyboard-style case, making the
+"Assistent" the coolest and largest Soviet computer in this form factor.
 
-Inside the computer, one above the other, there are 5 PCBs: a keyboard board,
-a video adapter board and 128 kilobytes of RAM, a central processor board, a
-ROM board, a drive controller board and 1 megabyte of RAM. Inside the computer
-case is still a switching power supply.
+Stacked one above another inside the case are five PCBs: the keyboard board, the
+video adapter board with 128 KB of RAM, the CPU board, the ROM board, and an
+expansion board carrying the floppy disk controller and 1 MB of RAM. A switching
+power supply is also tucked inside the enclosure.
 
-Assistant 86 128 computer has a i8086 processor operating at a frequency of
-4.7 MHz. This is a faster processor than was found in the original IBM PC.
-i8088 was used there. i8086 has an external data bus of 16 bits, while i8088
-has only 8 bits, which significantly affects the speed of exchange with RAM.
-A full-fledged CGA video adapter is installed in the Assistant 86 128. Unlike
-the original IBM PC, the "snow" in the Assistant was removed in the 80x25x16
-color text mode. The original IBM PC did not have enough video memory speed to
-run the processor and monitor at the same time. When the program changed
-something on the screen, a noise similar to snow appeared on the screen. The
-Assistant 86 128 has a full-fledged XT keyboard with a separate microcontroller
-(KR1816BE35). The expansion connector on the computer is non-standard, but if
-you wish, you can make an adapter for an ISA board.
+The "Assistent" runs on a K1810VM86 processor—an Intel 8086 clone—clocked at
+4.7 MHz. That makes it 1.5 times faster than the CPU in the original IBM PC,
+which used an Intel 8088. While the 8088 had only an 8-bit external data bus,
+the 8086 features a full 16-bit bus, significantly boosting memory throughput.
+Video is handled by a full-fledged CGA adapter built around the KM1809VG6 chip
+(a Motorola 6845 equivalent). Whenever a program updates the screen, snow-like
+interference appears on the display. The "Assistent" also includes a proper XT
+keyboard with a dedicated microcontroller (KR1816VE35). Its expansion slot uses
+a non-standard pinout, though you can build an adapter for standard ISA cards if
+needed.
 
-My computer has an expansion board containing 1 megabyte of RAM (976 kB
-available) and a floppy disk drive controller. Without this board, you will have
-to load programs from a tape cassette. By the way, the first IBM PC had such an
-opportunity. A program or game found on a floppy disk with friends simply cannot
-be recorded on a cassette. It is not obvious how to connect a tape recorder to
-a regular IBM PC and where to get programs for recording on a cassette. The game
-being recorded should work without MS DOS operating system, on a bare BIOS and
-require no more than ~100 KB of RAM. Without a RAM expansion card, the computer
-has only 128 kilobytes, some of which uses the BIOS and video adapter. The most
-interesting games and programs disappear immediately. But on the other hand,
-BASIC is flashed into the ROM of the computer. Without an expansion board
-installed, after turning on the computer, we get into BASIC. You can start
-writing your program.
+This unit has an expansion board installed with 1 MB of RAM (976 KB usable due
+to ROM mapping) and a floppy drive controller. Without this board, programs must
+be loaded from cassette tape—a feature the earliest IBM PCs also supported.
+However, you can't just dump a program or game from a friend's floppy disk onto
+a cassette: it is far from obvious how to wire a tape recorder to a standard IBM
+PC or where to find tape-ready software. Any game recorded to tape has to run
+directly on bare BIOS without MS-DOS and fit within roughly 100 KB of RAM.
+Without the RAM expansion board, the machine only has 128 KB total, part of
+which is consumed by the BIOS and video adapter—immediately ruling out most
+interesting games and applications. On the bright side, BASIC is built into the
+ROM: without the expansion board, powering on the computer boots straight into
+BASIC so you can start writing programs right away.
 
-When we load MS DOS no program starts due to lack of RAM. MS DOS does not see
-extended memory, all ~100 KB of base memory are occupied by the operating system
-itself. It is required to reflash the BIOS, which is tightly soldered to the
-board. Or download the driver, which fortunately was found on one of the floppy
-disks. The ability to create a virtual disk using RAM was built into this
-driver. MS DOS cannot use the entire megabyte of memory. The excess is just
-convenient to use for a virtual disk. After the operating system is loaded,
-system files are copied there, which are constantly loaded from a floppy disk
-(command.com, vc.com...). The boot floppy after loading can be removed from the
-drive, replacing it, for example, with a game.
+When booting MS-DOS, however, no programs will launch due to insufficient
+memory. MS-DOS does not recognize the extended RAM on its own, and the entire
+~100 KB of conventional memory is eaten up by the operating system itself.
+Fixing this requires either reflashing the BIOS—which is soldered directly to
+the board—or loading a custom driver that was fortunately found on one of the
+floppy disks. This driver includes a built-in RAM disk utility. Since MS-DOS
+cannot address the full megabyte of memory anyway, putting the surplus to use as
+a virtual drive works out great. Once the OS boots, frequently accessed system
+files (such as command.com and vc.com) are copied over to the RAM disk, allowing
+you to eject the boot floppy and swap in a game disk.
 
-MS DOS only supports 5.25" 360 kB floppy disks. If you connect a newer 80-track
-drive instead of a 40-track drive to your computer and load the 800.com driver,
-then the same 360 kB floppy disks can be formatted on 800 kB. It 800 kB floppies
-can be read and write on a big computer.
+MS-DOS on this machine only supports 360 KB 5.25-inch floppy disks, and the
+system will only boot from those. If you swap the 40-track drive for a newer
+80-track unit and load the 800.com driver, those same 360 KB disks can be
+formatted to 800 KB and read or written on a standard PC. However, the 360 KB
+boot disks themselves will no longer be readable on a regular IBM PC. A standard
+PC knows that when using an 80-track drive with a 360 KB disk, it should only
+step across even-numbered tracks—emulating a 40-track drive, which is the right
+behavior. The "Assistent," by contrast, assumes it has a 40-track drive attached
+even when an 80-track drive is installed, writing to every consecutive track.
 
-In general, this is a full-fledged IBM PC, a little faster than the original and
-without some of its jambs. It can run all programs for MS DOS / 8086 / CGA. You
-can even run Windows 3.0 and older versions.
+Fortunately, there is a workaround: you can install two floppy drives—one 720 KB
+and one 360 KB. Once you hook up the second drive, though, neither the BIOS nor
+the OS will see it. Why? Because you have to tell the BIOS that a second drive
+is installed. Makes sense. And how do you enter the BIOS setup? Take a guess.
+That's right—you have to disassemble the computer, which consists of five
+stacked circuit boards. On the fourth board, in the top-right corner, there are
+PCB traces acting as jumpers that have to be cut with a knife.
+
+Overall, it is a full-fledged IBM PC compatible—a bit faster than the original
+and free of several of its quirks. It runs virtually all MS-DOS, 8086, and CGA
+software, and can even handle Windows 3.0 and earlier versions.
+

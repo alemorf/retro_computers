@@ -9,14 +9,14 @@ Graph	384x256x4, palette 64 colors
 The computer was developed at the Bashkir Scientific and Production Association
 named after S. M. Kirov in Ufa (Bashkir ASSR), which is where it got its name.
 It is a rare machine with very little native software, though this drawback is
-partially offset by the CP/M operating system. The Bashkiria 2M solves two major
+partially offset by the CP/M operating system. The Bashkiria-2M solves two major
 pain points of running CP/M: limited RAM and slow text scrolling. The system
 comes with 128 KB of RAM (64 KB of main memory and 64 KB of video memory), and
 its video adapter features hardware vertical scrolling. This allows you to push
 CP/M to its limits.
 
 "To its limits" comes with one caveat—a slightly higher screen resolution would
-have been nice. The Bashkiria 2M has a resolution of 384×256 pixels. This was
+have been nice. The Bashkiria-2M has a resolution of 384×256 pixels. This was
 optimal for the color TVs and monitors of that era: the dot pitch and focus of
 CRTs still allowed you to make out individual pixels, and the pixel aspect ratio
 at this resolution is close to square. However, working with text in CP/M is

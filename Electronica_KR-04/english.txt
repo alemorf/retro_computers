@@ -4,9 +4,80 @@ Year	1990
 RAM	62 KB
 ROM	6 KB
 CPU	K580VM80A 2.5 MHz
-Text	60x28x2, 30x28x4
-Graph	480x224x2, 240x224x4
+Text	60×28×2, 30×28×4
+Graph	480×224×2, 240×224×4
 Sound	K580VI53
 Group	Radio-86RK
 
-TODO
+The "Electronica KR-04" is a "Radio-86RK" computer with color graphics. Its
+video controller is still built around the KR580VG75 chip—so how did the
+designers manage to produce true graphics on it?
+
+The original "Radio-86RK" uses a fixed 128-character generator with 6×8 dot
+cells. It lacks lowercase letters, though it includes semigraphic glyphs that
+enable a 128×62 2-color graphics mode.
+
+The "Electronica KR-04," by contrast, features a 2,048-character generator with
+8×8 dot cells—or 4×8 dot cells using 4 colors chosen from a 64-color palette.
+All character definitions reside in main RAM and can be modified at any time.
+
+To achieve the 480×224 2-color and 240×224 4-color graphics modes, the entire
+video buffer is filled with unique character codes while the program modifies
+only the character generator in RAM.
+
+If you update both the video buffer and the character generator simultaneously,
+you get a hardware-accelerated tile graphics mode. By writing a single byte, a
+programmer can update an entire 8×8 pixel block at once, dramatically speeding
+up game rendering.
+
+On top of that, the KR580VG75 controller supports hardware vertical and
+horizontal scrolling, making fast-paced platformers possible. Unfortunately,
+the machine arrived far too late, so almost no games were ever written for it.
+
+The 480×224 and 240×224 graphics modes are generated as follows. The pixel
+clock is 10 MHz in monochrome mode and 5 MHz in color mode. In monochrome mode,
+this yields 10,000,000 Hz / 15,625 Hz × 0.75 = 480 visible pixels per scanline,
+or 480 / 8 = 60 characters. In color mode, that gives 240 pixels across the
+same 60 characters. Notice that: 60, not 64. If you try to output 64
+characters, 4 of them spill off the edge of the screen. Some vintage analog
+monitors could be adjusted to overscan beyond standard margins, but all modern
+digital TVs will display only 60 characters.
+
+Built on top of these graphics modes are software-rendered text modes of 40×25
+4 colors and 80×25 2 colors, using a 6×8 character cell with a 1-pixel line
+spacing.
+
+Beyond graphics, the "Electronica KR-04" outperforms a stock "Radio-86RK" across
+the board: 62 KB of RAM instead of 16 or 32 KB, and a 2.5 MHz CPU instead of
+1.7 MHz. Software compatibility with the "Radio-86RK" exists only at the BIOS
+level.
+
+*** Software ***
+
+Resetting the computer while holding down the Spacebar launches a built-in RAM
+diagnostic routine. If the memory passes, the screen displays "ОЗУ ИСПРАВНО"
+(RAM OK). If a fault is found, the system emits an 800 Hz tone for 2 seconds and
+may display the number of the faulty RAM chip on screen.
+
+Upon powering on, the system prompts you to select a display mode:
+
+"48K/40" — 40×25 text, 240×224 graphics, 4 colors, 48 KB RAM available to
+programs.
+
+"48K/80" — 80×25 text, 480×224 graphics, 2 colors, 48 KB RAM available to
+programs.
+
+"16K/64" — 64×25 text, 2 colors, video RAM mapped to match a 16 KB
+"Radio-86RK."
+
+"32K/64" — 64×25 text, 2 colors, video RAM mapped to match a 32 KB
+"Radio-86RK."
+
+In the last two modes, only 60 characters are visible horizontally.
+
+Next, the built-in "Monitor" launches. It supports the D, F, M, T, C, S, G, O,
+I, and R commands, which are documented in the "Radio-86RK" section.
+
+Using ESC sequences and BIOS text output routines, programs can switch video
+modes, configure the palette, set colors, and draw points, lines, and bitmaps.
+
