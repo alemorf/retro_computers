@@ -1,12 +1,45 @@
 Pravetz 8D
 
-Year	≤1986
+Year	1985
 RAM	48 KB
 ROM	16 KB
-CPU	6502 1 MHz
-Graph	240x200x8
-Sound	AY-3-8910
+CPU	CM630P 1 MHz
+Graph	240×200×8
+Sound	AY-3-8912
 In ROM	Basic
 Group	Oric Atmos
 
-TODO
+The "Pravetz 8D" is a Bulgarian computer compatible with the British "Oric
+Atmos." The "Oric Atmos" was designed to compete with the British "ZX Spectrum
+48" and was slightly better on paper: it features a hardware text mode in
+addition to graphics, as well as an AY-3-8912 sound chip, which didn't appear
+in the Spectrum lineup until the "ZX Spectrum 128." Nevertheless, the ZX
+Spectrum won the market, and the Atmos lost.
+
+This computer has a very unusual video memory layout. You can place video
+controller command codes right inside video RAM to switch display modes or
+change the ink and paper colors. These are values 00h–1Fh and 80h–9Fh, which
+render on screen as blank spaces—just like in one of the modes of the KR580VG75
+chip. In text mode, each byte encodes a 6×8 character from a 96-character
+generator. In graphics mode, each byte defines 6 horizontal pixels. Bit 7 is
+used for RGB color inversion of the six dots in that byte—turning red into
+cyan, for instance.
+
+Instead of discrete logic ICs, it uses a custom ULA chip, making the mainboard
+remarkably compact.
+
+At first glance, the "Pravetz 8D" looks like a Russian computer because of the
+Cyrillic legends on its keys, though the layout is Bulgarian and lacks the
+letter "Ы." The Pravetz also boasts an excellent mechanical keyboard—far better
+than the one on the original Atmos.
+
+Several other computers share a similar name: the Pravetz 82, 8M, 8A, 8E, 8C,
+and 8S. Unlike the 8D, all of them are Apple II compatibles—considerably larger,
+more expensive, and equipped with floppy drives. There is also the Pravetz 16,
+which is an IBM PC compatible altogether.
+
+Someone once told me an unverified story that "Bulgaria bought an entire
+computer factory in the United States along with all its documentation and
+materials, and shipped everything back home—even the power outlets out of the
+walls."
+
