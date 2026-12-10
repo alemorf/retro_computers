@@ -30,8 +30,7 @@ remarkably compact.
 
 At first glance, the "Pravetz 8D" looks like a Russian computer because of the
 Cyrillic legends on its keys, though the layout is Bulgarian and lacks the
-letter "Ы." The Pravetz also boasts an excellent mechanical keyboard—far better
-than the one on the original Atmos.
+letter "Ы."
 
 Several other computers share a similar name: the Pravetz 82, 8M, 8A, 8E, 8C,
 and 8S. Unlike the 8D, all of them are Apple II compatibles—considerably larger,
