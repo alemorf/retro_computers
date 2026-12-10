@@ -4,7 +4,7 @@ Year	1990
 RAM	62 KB
 ROM	6 KB
 CPU	K580VM80A 2.5 MHz
-Text	60×28×2, 30×28×4
+Text	60×25×2, 60×28×2
 Graph	480×224×2, 240×224×4
 Sound	K580VI53
 Group	Radio-86RK
@@ -48,9 +48,11 @@ Built on top of these graphics modes are software-rendered text modes of 40×25
 spacing.
 
 Beyond graphics, the "Electronica KR-04" outperforms a stock "Radio-86RK" across
-the board: 62 KB of RAM instead of 16 or 32 KB, and a 2.5 MHz CPU instead of
-1.7 MHz. Software compatibility with the "Radio-86RK" exists only at the BIOS
-level.
+the board: the CPU runs at 2.5 MHz instead of 1.7 MHz, and RAM is expanded to
+62 KB versus 16 or 32 KB. A 2 KB ROM bank is permanently mapped to addresses
+F800h–FFFFh, while all controllers in the "Electronica KR-04" are moved out of
+memory space into dedicated I/O port space. Software compatibility with the
+"Radio-86RK" exists only at the BIOS level.
 
 *** Software ***
 
