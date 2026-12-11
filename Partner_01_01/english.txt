@@ -4,9 +4,55 @@ Year	≤1990
 RAM	64 KB
 ROM	16 KB
 CPU	K580VM80A 1.7 MHz
-Graph	128x124x2
-Text	64x25x2, 64x31x2
+Graph	128×124×2
+Text	64×25×2, 64×31×2
 Sound	K580VI53
 Group	Radio-86RK
 
-TODO
+The "Partner 01.01" is an improved version of the "Radio-86RK" computer. Its
+RAM has been expanded to 64 KB, and several programs are built right into the
+ROM: "Monitor," a text editor, BASIC, and an Assembler. Thanks to this, you can
+start programming immediately after powering on—there is no need to load BASIC
+or the Assembler from cassette tape.
+
+The computer has poor compatibility with the "Radio-86RK." Most games will not
+run on it because the addresses of all peripheral devices were changed.
+Compatibility is maintained only at the level of ROM entry points.
+
+The character generator of the "Partner 01.01" contains 1,024 characters—8 sets
+of 128 glyphs each. However, there is a hardware limitation: no more than 16
+character-set switches are allowed per text line on screen. In addition to the
+standard "Radio-86RK" character set, it includes the main GOST encoding and a
+wide variety of semigraphic characters.
+
+The built-in parallel port was removed from the circuit. Every other
+"Radio-86RK" clone has one, but it is missing here, making it impossible to
+connect an external ROM or an SD card controller directly.
+
+This machine was frequently converted into a ZX Spectrum compatible by replacing
+the stock PCB with a "Leningrad" or "Pentagon" board, for example. There is
+plenty of room inside the case for most circuit boards and even a floppy disk
+drive. The keyboard is also easy to adapt to the ZX Spectrum layout: new paper
+labels are inserted into the keycaps, while the PCB traces are cut and rewired.
+Moreover, the "Partner 01.01" uses a reed-switch keyboard, making it very
+reliable.
+
+A switching power supply is housed inside the case.
+
+There are 4 expansion slots located on the top panel of the case. I know of 5
+expansion modules produced for this computer:
+
+* "Partner-02.01" — parallel interface module.
+
+* "Partner-02.11" — serial interface module based on the KR580VV51A chip
+(9600 baud).
+
+* "Partner-03.11" — EPROM programmer module.
+
+* "Partner-01.51" — floppy disk controller module, enabling operation with the
+CP/M operating system.
+
+* "Partner-01.61" — color semigraphics module (MCPG). Adds a programmable
+character generator where each pixel can be set to one of 8 colors. Supported
+only by a few games bundled with the module. The photos of this module below
+were taken from Kinder5912.
