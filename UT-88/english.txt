@@ -1,18 +1,48 @@
 UT-88
 
-Year	1988
+Year	1989
 RAM	64 KB
 ROM	2 KB
 CPU	K580VM80A 1.7 MHz
-Graph	128x50x2
-Text	64x25x2
+Graph	128×50×2
+Text	64×25×2
 
-"UT-88" is a self-assembly computer. In the 80s in the USSR in some magazines
-published a circuits of computers for self-assembly. These were very simple
-computers. First of all, they were not intended for playing or work, but
-for teaching digital circuitry.
+The "UT-88" is a Soviet DIY home computer. Its schematics, PCB layouts, and hex
+dumps were published in 1989 in the magazine "UT for Skillful Hands" ("Levsha", a
+supplement to "Young Technician", No. 2–8), and later featured in the book "From
+DIY Projects on Logic Gates to Microcomputers" (1993) by V. G. Bartenev and
+B. E. Alginin.
 
-and Circuits description of the computer "UT-88" were published in 1989 in the
-magazine "UT for skillful hands" ("Lefty", supplement to the magazine "Young
-Technician", 1989, No. 2-8). And later in several more books. Based on one of
-these books, I built this computer.
+The defining feature of the "UT-88" is its step-by-step modular design. First,
+the hobbyist built the CPU module—a "minimal configuration" microcomputer
+resembling a programmable calculator, complete with a 17-key keypad, a 6-digit
+seven-segment LED display, and 1 KB of RAM. A 1 KB ROM housed a basic "Monitor"
+with a real-time clock, allowing the builder to enter machine code and learn how
+a microprocessor works right away.
+
+In the next stage, a display module was added, bringing a full keyboard and TV
+text output. Although I listed the resolution as 64×25 in the specs, the video
+adapter actually outputs 32 lines of text—the extra lines simply fall off the
+edge of the screen, just like on the "Micro-80."
+
+The system could then be expanded with a 64 KB dynamic RAM board.
+
+Next came a solid-state RAM disk of up to 256 KB, making it capable of running
+the CP/M operating system and its software library.
+
+The book also included instructions for building an EPROM programmer (for
+K573RF2/RF5 chips) and interfacing a dot-matrix printer.
+
+The "UT-88" is a reworked version of the "Micro-80." When built in its full
+computer configuration, the "UT-88" and "Micro-80" share identical device
+addresses, compatible keyboards, and compatible video adapters. At the software
+level, the two machines are indistinguishable: for example, you can flash
+"Micro-80" firmware into a "UT-88" and everything will work.
+
+Like the "Micro-80," this machine was designed primarily to teach digital
+circuitry rather than for gaming or office work.
+
+I built my own "UT-88" from the book, skipping the calculator stage in favor of
+the full configuration with a few tweaks: I expanded the font to 6×10 pixels and
+eliminated screen interference.
+
