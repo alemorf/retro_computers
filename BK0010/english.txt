@@ -4,122 +4,120 @@ Year	1985
 RAM	32 KB
 ROM	24 KB
 CPU	K1801VM1 3 MHz
-Graph	512x256x2, 256x256x4
+Graph	512×256×2, 256×256×4
 In ROM	Focal
 Group	BK-0010
 
-BK0010 is a Soviet school and home computer. Developed by NPO "Scientific
-Center”, now it is Sitronics. This computer uses Soviet 16 bit processor 
-KR1801VM1 of their own design. The processor has no foreign analogues, but using
-the PDP11 command set, which was developed by DEC corporation. But this does
-not mean that the processor is not Soviet. I'll give you an analogy. AMD
-releases processors with an instruction set developed by Intel.
+The "BK-0010" is a Soviet school and home computer developed by NPO "Scientific
+Center" (now Sitronics). It runs on a Soviet 16-bit K1801VM1 processor of their
+own design. The chip has no direct foreign counterparts, though it uses the
+PDP-11 instruction set created by the American company DEC. That doesn't make
+the processor any less Soviet. To draw an analogy: AMD makes processors using
+an instruction set developed by Intel.
 
-The word PDP11 means not only the processor instruction system, but also
-computer architecture that allows you to run operating systems and programs
-for PDP11.
+The term PDP-11 refers not just to the processor's instruction set, but to the
+entire computer architecture that allows running PDP-11 operating systems and
+software.
 
-BK0010 could not run operating systems and programs from PDP11. Few memory, but
-the memory can be increased. The unsolvable problem was the video memory located
-in the middle of the address space (at addresses 4000h-7FFFh). The RTOS
-operating system (standard for the PDP11) and its programs required contiguous
-address space from the beginning of memory. The error is very common. 
-ZX Spectrum computer had the same address space problem, not allowing you to run
-the CP/M operating system.
+As it turns out, the "BK-0010" cannot run PDP-11 operating systems or
+programs. It has little RAM, though memory can be expanded. The unsolvable
+problem is the video buffer sitting right in the middle of the address space
+(at 4000h–7FFFh). The RT-11 operating system (standard for the PDP-11) and its
+applications require contiguous RAM starting from address zero. This is a very
+common design flaw: the ZX Spectrum 48K suffers from the exact same memory
+layout issue, preventing it from running CP/M.
 
-The keyboard of the BK0010 is not comfortable, but it is cheap and maintainable.
-In it the most common tact buttons (PKN-150) were used, which even now buy is
-not a problem. Their only drawback is a very small move. Over button places a
-full-size key. And on the keys lies printout. They certainly could put names on
-the keys, but the inscriptions on the keys erased by fingers cannot be restored
-at home. There are no problems at all to make a new printout and laminate it.
+The "BK-0010" keyboard is uncomfortable to type on, yet cheap and easy to
+repair. It uses ubiquitous tactile switches (PKN-150) that are still easy to
+buy today, their only downside being very short key travel. A printed legend
+overlay sits over the keys. The factory could have printed legends directly
+onto the keys, of course, but worn-off lettering is impossible to restore at
+home—whereas printing and laminating a fresh overlay today is effortless.
 
-On the right, under the cover, there is a socket for ROM chips. The thing is not
-needed and even dangerous, there are enough idiots in schools. The switch under
-the cover is a reset. Not a button, but a switch with two positions! To reboot
-computer, you need to remove the cover and pull the tiny switch left and right.
-I can't understand it. It's easier to turn off and turn on the power supply,
-which was external.
+On the right, tucked under a cover, is a socket for ROM chips—a pointless and
+even dangerous feature given the number of fools in schools. Under that same
+cover hides the reset switch. Not a button, but a two-position toggle switch! To
+reboot the computer, you have to pop off the cover and flick a tiny switch back
+and forth. That makes no sense to me. It is much easier to cycle the external
+power supply.
 
-The computer had 32 kilobytes of RAM, of which half was used under video memory.
-Programs had only 16 kilobytes left. You can work, but still little memory. The
-video adapter supported two modes 512x256 2 colors, 256x256 4 colors. There is
-hardware vertical scrolling.
+The machine comes with 32 KB of RAM, half of which is consumed by video memory,
+leaving just 16 KB for user programs. It is workable, though still quite
+cramped. The video adapter supports two modes: 512×256 (2 colors) and 256×256
+(4 colors), along with hardware vertical scrolling.
 
-In order to reduce the cost, school computers did not solder parts for the
-256x256 mode 4 colors. There is a place on the board, but there are no details.
+To cut costs on school units, the components for the 256×256 4-color mode were
+left unpopulated at the factory. The pads are right there on the PCB, just
+missing the parts.
 
-4 colors is not so bad if you could choose any 4 colors from the palette.
-But the palette was not added. The computer had 4 fixed colors: black,
-red, blue, green. But this was all over the place. IBM PC with CGA adapter
-also had two terrible fixed palettes.
+Four colors wouldn't be so bad if you could pick any four from a palette, but
+no palette was provided. The computer has four fixed colors: black, red, blue,
+and green. That was standard practice at the time, though—an IBM PC with a CGA
+adapter is stuck with two awful fixed palettes as well.
 
-In a normal computer, the program itself switches the video adapter mode. If the
-program needs 512x256, then it will enable it. If 256x256, then enable it.
-BK0010 has two connectors on the back, one for 512x256 resolution, the second
-one is for 256x256. If the program is written for 512x256 and TV connected to
-256x256 socket, you'll see colored porridge. If the program is written for
-256x256 4 colors, and the connector will be in 512, then the color image will
-be represented by shading. In this case, colors 1 and 2 will be similar.
+On other computers, software switches video modes automatically: if a program
+needs 512×256, it enables it; if it needs 256×256, it switches to that. The
+"BK-0010," however, has two separate connectors on the back—one for 512×256 and
+another for 256×256. If a program is written for 512×256 while the TV is
+plugged into the 256×256 jack, you get a colorful mess. Conversely, if a 4-color
+256×256 program is run through the 512 jack, colors turn into dithering
+patterns, with colors 1 and 2 looking nearly identical.
 
-The situation is complicated by the fact that the wires had to be soldered by
-yourself (from the computer there should be two connectors). Only for this it
-was necessary to be able to solder, therefore most of people worked like that.
-See screenshot.
+Making matters worse, you have to solder the cables yourself (using two plugs on
+the computer side). Since that requires soldering skills, most people didn't
+bother and just ran everything as is. See the screenshot on the right.
 
-BK0010 uses a hardware keyboard controller. The program immediately receives
-code of the pressed key. Only now BK0010 cannot process several simultaneously
-pressed keys, this problem is hardware and not solvable. And no
-auto-repeat when a key is pressed for a long time, this is a software problem.
+The "BK-0010" uses a hardware keyboard controller, so programs immediately
+receive the scan code of a pressed key. However, it cannot register multiple
+simultaneous keypresses—an unfixable hardware limitation. There is also no
+auto-repeat when holding a key down, which is a software limitation.
 
-A lot of games for BK were released and ported. And this despite the fact that
-for transfer games had to completely rewrite the entire code.
+A great many games were released for and ported to the BK—remarkable
+considering that porting a game meant rewriting the entire codebase from
+scratch.
 
-In schools, computers were networked, where as a central computer DVK computer
-was used. DVK contains two six-port network boards (it is more correct to call
-the "controller of telegraph channels"). And from each BK was connected a wire
-to DVK.
+In schools, these machines were networked together using a DVK computer as the
+central server. The DVK housed two six-port network cards (more accurately
+called "serial (telegraph) channel controllers" KTLK-6), with a cable running
+from each BK to the DVK.
 
 *** Focal ***
 
-The ROM of the BK0010 computer contains the Focal programming language. After
-turning on the computer, you could start programming on the Focal. Although all
-country taught BASIC.
+The ROM of the "BK-0010" contains the Focal programming language. That means
+you can start coding in Focal right after powering on the computer—even
+though the entire country was learning BASIC.
 
-Focal was the standard language for PDP computers. It was very simple and
-small, which allowed to work on the first computers. This language is deciphered
-as FORmula CALculator, which actually speaks of its opportunities. From a
-programmer's point of view, Focal is very similar to BASIC, but there no string
-variables and graphical functions. There are only 26 teams in the BK Focal and
-20 functions. Let me briefly talk about it. If not me, then you won't know
-never:
+Focal was a standard language for PDP computers. It is very simple and
+compact, which allowed it to run on the earliest machines. The name stands for
+FORmula CALculator, which sums up its capabilities well. From a programmer's
+perspective, Focal looks a lot like BASIC, except it lacks string variables. Let
+me give you a quick rundown—if I don't, you might never find out:
 
-Each line of the Focal program has a fractional number, for example "1.10",
-"1.20", "5.15". If you enter 1.1, it will mean 1.10.
+Every line in a Focal program has a fractional number, such as "1.10," "1.20,"
+or "5.15." If you type 1.1, it is interpreted as 1.10.
 
-Commands can be abbreviated to a single letter. All Focal commands beginning
-from different letters. And the simplest Focal program looks like this:
+Commands can be abbreviated to a single letter. A simple Focal program looks
+like this:
 
-// Output the text "Enter a number " and enter the number from the keyboard
-// into the variable X
-1.10 ASK "Enter number", X
+// Print "Enter number " and read a number from the keyboard into variable X
+1.10 ASK "Enter number ", X
 
-// Evaluate the expression and write the result to Y
+// Evaluate the expression and store the result in Y
 1.20 SET Y = X * 2 - 6
 
-// Calculate the value of the expression Y-10, and if it is less than zero,
-// then go to line 1.10. If equal to zero, then to line 1.80. If more
-// zero, then on line 1.40
+// Evaluate Y-10: if less than zero, jump to line 1.10; if equal to zero,
+// jump to line 1.80; if greater than zero, jump to line 1.40
 1.30 IF(Y-10) 1.10, 1.80, 1.40
 
-// Print the text "Result" and the value of the variable Y
-1.40 TYPE "Result", Y
+// Print "Result " followed by the value of variable Y
+1.40 TYPE "Result ", Y
 
-// Print this program
+// Print the program listing
 WRITE
 
-// Run this program
+// Run the program
 GO
 
-That's actually all. Several games were written on the focal point, some even
-have become cult. For example "Kingdom of Euphoria".
+And that's pretty much it. Several games were written in Focal, and some even
+became cult classics—such as "Kingdom of Euphoria."
+
