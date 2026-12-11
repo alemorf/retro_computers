@@ -4,9 +4,64 @@ Year	1987
 RAM	113 - 257 KB
 ROM	24 KB
 CPU	K580VM80A 2.5 MHz
-Graph	512x256x8, 16 colors palette
-Text	64x16x2
+Graph	512×256×8, 16 colors palette
+Text	64×16×2
 Sound	K580VI53
 In ROM	Basic
 
-TODO
+The PK8010 and PK8020 are Soviet school and home computers. The PK8010 served as
+the student workstation: it is the exact same computer built on the same PCB,
+only with several components left unpopulated at the factory—most notably the
+floppy disk controller. If needed, soldering those parts in is fairly
+straightforward, and far easier than hunting down a floppy controller for a UKNC,
+for example.
+
+These machines are often seen as a three-piece setup consisting of a keyboard, a
+monitor, and what looks like a desktop system unit. That box isn't actually the
+system unit: all of the computer's electronics are housed inside the keyboard
+enclosure, while the box under the monitor holds only the floppy drives and power
+supply.
+
+What makes the "Korvet" particularly interesting is its hardware graphics
+accelerator—dedicated circuitry that speeds up line drawing, text rendering,
+shape filling, and screen clearing. This is great for vector graphics, charts,
+CAD, and BASIC programming. The Korvet's BASIC is fully compatible with the MSX
+standard, including all graphics statements, and graphics rendering on the
+Korvet is faster than on a UKNC or an IBM PC (8088 + CGA). However, it lacks
+hardware acceleration for sprite blitting, block copying, and screen scrolling,
+so it isn't suited for fast-paced console-style games (like those on the Dendy /
+NES).
+
+The Korvet stands out among other Soviet computers for its high-resolution color
+display mode of 512×256 in 8 colors—surpassed only by the UKNC (640×288).
+
+The Korvet comes with either 113 KB or 257 KB of RAM; replacing the K565RU6
+memory chips with K565RU5 upgrades it to 257 KB. Why such unusual numbers? The
+memory is split into five banks: 64 KB of main RAM for the CPU, 16 or 64 KB of
+video RAM for the red graphics plane, 16 or 64 KB for blue, 16 or 64 KB for
+green, plus 1 KB dedicated to the hardware text mode. Literally a third of the
+mainboard is packed with memory chips.
+
+The 64×16 2-color text mode can run simultaneously alongside the graphics layer.
+Unused portions of video memory can be repurposed for general data storage—or all
+of it, if a program uses text mode exclusively.
+
+If you connect a Korvet to a standard TV, part of the picture spills beyond the
+edges of the screen, much like on the "Vector Start 1200" or "Krista 2." The
+Korvet requires a properly adjusted monitor.
+
+BASIC is built into the ROM, so you can start coding or run a classroom lesson
+immediately after powering on. With a floppy drive attached, the system boots
+into CP/M or its Soviet equivalent, MicroDOS. Multiple units can also be linked
+into a local area network using the built-in network controller found in every
+machine. Depending on the unit, you may get a durable reed-switch keyboard—which
+is always a treat—or a less reliable conductive-rubber one. Rounding out the
+specs are parallel and serial ports along with two joystick ports.
+
+The Korvet was designed in the mid-1980s at the Moscow State University Institute
+of Nuclear Physics. Serial production began in 1987 across several plants of the
+Ministry of Radio Industry, including the Brest Electromechanical Plant and the
+Baku Radiostroyenie Production Association. In 1988, the USSR Ministry of
+Education adopted it as a standard platform for school computer science classes:
+KUVT computer labs were built around one teacher's PK8020 workstation and up to
+15 student PK8010 units linked via a local area network.
