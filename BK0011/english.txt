@@ -4,42 +4,45 @@ Year	1989
 RAM	128 KB
 ROM	32 KB
 CPU	K1801VM1 4 MHz
-Graph	512x256x2, 256x256x4, 8 colors palette
+Graph	512×256×2, 256×256×4, 8 colors palette
 In ROM	Basic
 Group	BK-0010
 
-BK0011 is a continuation of the development of the computer BK0010.01. CPU 
-frequency has been increased from 3 MHz to 4 MHz. RAM has been increased from
-32 kB up to 128 kB. Previously, only 16 kB was available to the user, the rest
-was occupied by video memory, and now 112 kB is available. The difference is 7
-times! Used paging memory, because address space of the K1801VM1 processor only
-64 kB.
+The "BK-0011" is a further development of the "BK-0010.01" computer. Its CPU
+clock speed was increased from 3 to 4 MHz, and RAM was expanded from 32 to
+128 KB. Previously, only 16 KB was available to the user while video memory
+took up the rest; now 112 KB is free—roughly seven times as much. Because the
+K1801VM1 processor's address space is limited to 64 KB, the "BK-0011" uses
+paged memory addressing.
 
-An external floppy drive controller was supplied with the BK0011 computer. But
-this only applies to home versions. Only one controller was included to schools
-complect of 13 computers.
+The home version of the "BK-0011" shipped with an external floppy drive
+controller. However, that applied only to retail home units—schools received
+just a single floppy controller per classroom of 13 computers.
 
-To run some programs for BK0010 on BK0011, you must first load the BK0010 ROM
-image into RAM. Entry points and set of routines in the ROM of BK0011 has
-changed significantly. Also in programs for BK0010 launched there will be no
-sound on BK0011 due to an error in the computer circuit.
+To run certain programs written for the "BK-0010" on the "BK-0011," you must
+first load a "BK-0010" ROM image into RAM, as the ROM entry points and
+subroutines changed significantly in the "BK-0011." In addition, "BK-0010"
+programs running on the "BK-0011" have no sound due to a quirk in the
+hardware design.
 
-Page management added to unused control bits port of sound port. And so that
-old programs do not accidentally switch the memory page, working with sound, the
-authors of the computer blocked this port entirely for old programs. In the
-BK0011M computer, next version of BK0011, the sound was returned. There are
-blocked only the page memory control bits.
+Memory page switching was mapped to unused bits of the sound control port
+(system register 177716). To prevent legacy software from accidentally
+switching memory pages while generating audio, the designers disabled the
+entire port for old programs on the "BK-0011." In the next revision, the
+"BK-0011M," sound was restored by blocking only the page-switching bits while
+leaving the rest of the port—including audio—functional.
 
-Everyone was waiting for a new video mode, everyone wanted 8 or 16 colors.
-256x256 4 colors for 1989 year is not serious. But no, the graphics mode has not
-changed. Appeared the ability to select one of two video pages to be displayed
-on the monitor. And appeared a palette, or rather 16 alternative sets of colors.
+Screen resolutions remained unchanged: 512×256 2 colors and 256×256 4 colors.
+New capabilities were added, though: you can select between two video pages to
+display on the monitor and choose one of 16 palettes—that is, sets of 4
+colors.
 
-Take a look at palettes 5, 6, 7, 8. They contain identical colors. What for?
-Palettes 9, 10 are the same. What for? And you will not find a palette in which
-there would be blue and white colors. And this combination first comes to mind
-when you are going to write Norton commander. I can't think of a reason why they
-put together such a palette. Even if for the authors it is absolutely did not
-care.. Even if they choose colors by random way, by throwing the die, the result
-will be better. Unless, they mixed up at the factory firmware. We flashed the
-ROM of the palettes with firmware for the microprocessor. May be...
+Take a look at palettes 5, 6, 7, and 8—they contain identical colors. Why?
+Palettes 9 and 10 are the same. Why? And you won't find a single palette that
+includes both blue and white—the very first combination that comes to mind when
+writing a Norton Commander clone. I cannot think of any reason why they put
+together such a palette. Even if the author couldn't have cared less, even if
+they had picked colors at random by rolling a die, the result would have been
+better. Unless they mixed up the ROM images at the factory—flashing the
+palette ROM with firmware meant for the microprocessor. Maybe…
+

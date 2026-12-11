@@ -4,14 +4,50 @@ Year	1990
 RAM	128 KB
 ROM	32 KB
 CPU	K1801VM1 4 MHz
-Graph	512x256x2, 256x256x4, 8 colors palette
+Graph	512×256×2, 256×256×4, 8 colors palette
 In ROM	Basic
 Group	BK-0010
 
-BK0011M is a version of the BK0011 computer with repaired sound. Programs for
-BK0010 running on BK0011 were executed without sound.
+The "BK-0011M" is a revision of the "BK-0011" computer with fixed sound. No
+new features were added. This is the final computer in the BK series—though
+modern reproduction "BK-0011M" boards exist with an AY-8910 chip integrated
+onto the PCB.
 
-I will not dare to say for all BK0011M, but all computers that I have seen have
-a good keyboard. Keyboard similar in design to MC7007 (UKNC) or Delta S.
+During the development of the "BK-0011," memory page switching was wired to
+unused bits of the sound control port (system register 177716). To prevent
+legacy programs from accidentally switching memory pages while generating
+audio, the entire port was disabled for them on the "BK-0011." On this machine,
+sound was restored: only the bits responsible for memory page switching are
+blocked, while the remaining functions (including sound) work properly.
 
-No new features have emerged. This is the last computer in the BK series.
+I wouldn't venture to speak for every "BK-0011M," but every unit I have seen
+features a good keyboard similar in design to the MS7007 (UKNC) or "Delta-S."
+
+Unsold "BK-0011" units at the Exciton factory were reworked into "BK-0011M"
+machines using bodge wires, replacing a couple of logic ICs, and swapping the
+ROM. Some "BK-0011M" units can still be found in old enclosures with the
+original keyboard and an "M" sticker placed over the badge.
+
+A wide variety of operating systems exist for the "BK-0011M":
+
+* BK-11 — the official OS included with the computer, an adapted version of
+  DEC RT-11.
+
+* ANDOS, DX-DOS — systems using the MS-DOS-compatible FAT12 file system.
+  Floppy disks and hard drive partitions could be read on regular IBM PCs.
+
+* ANDOS — the most popular OS on the platform, running on both the "BK-0010"
+  and "BK-0011M."
+
+* MK-DOS, AO-DOS, NORD, Turbo-DOS — systems using the MicroDOS format,
+  inherited from early disk OSes for the "BK-0010." AO-DOS stood out with its
+  advanced scripting language and a Norton Commander-style file manager.
+
+* DX-DOS — an OS closely resembling MS-DOS that redirected cassette tape calls
+  to disk, allowing legacy tape software to run from floppy without
+  modification.
+
+* CSI-DOS — an unusual OS featuring its own file system, a RAM disk, the
+  X-Shell graphical windowing environment, and built-in support for the
+  AY-3-8910 sound chip and Covox.
+
