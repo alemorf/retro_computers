@@ -24,8 +24,9 @@ like a finished product. It also has the finest keyboard among all domestic
 Spectrum clones. The membrane keyboard is mounted on a steel plate and connects
 via ribbon cables to sockets on the mainboard.
 
-The ROM is original. In my opinion, this Delta is far better than the original
-ZX Spectrum.
+The firmware is not localized.
+
+In my opinion, this Delta is far better than the original ZX Spectrum.
 
 A combined floppy disk controller and sound coprocessor in a single enclosure
 was produced for the Delta-S. It connected to the right-side expansion port
