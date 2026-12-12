@@ -39,7 +39,7 @@ engineers created two address space maps:
 Memory map: 48 KB of working RAM, 16 KB of ROM — enabled by writing 2 to
 port C2h.
 
-Memory map: 16 KB not connected, 16 KB of video memory, 16 KB of program RAM,
+Memory map: 16 KB not connected, 16 KB of video memory, 16 KB of working RAM,
 16 KB of ROM — enabled by writing 0 to port C2h.
 
 The computer was developed in 1986 at the Lvov Polytechnic Institute by
