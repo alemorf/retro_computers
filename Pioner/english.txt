@@ -2,31 +2,29 @@ Pioner
 
 Year	≤1992
 RAM	48 KB
-ROM	2 - 10 KB
+ROM	2–10 KB
 CPU	K580VM80A 2 MHz
-Graph	384x256x5, 384x256x8
+Graph	384×256×5, 384×256×8
 Group	Specialist
 
-The "Pioner" is a standard "Specialist" computer featuring 5-color graphics,
-no parallel port, and an incompatible keyboard.
+The "Pioner" is a variant of the "Specialist" computer featuring 5-color
+graphics, no parallel port, and an incompatible keyboard.
 
-In its factory configuration, the computer came with only a single 2 KB ROM chip
-containing "Monitor" version 1. In this state, the machine cannot run most
-software. The PCB has pads for 4 additional ROM chips, so I installed 2 more
-and flashed "Monitor" version 2 onto them. For some reason, the CS signal wasn't
-routed to the extra ROM sockets, so I had to run two bodge wires across the
-board. Now the computer can run all software.
+From the factory, it came with only a single 2 KB ROM chip containing "Monitor"
+version 1. In this configuration, the machine cannot run most software. The PCB
+has pads for 4 additional ROM chips, so I installed 2 more and flashed "Monitor"
+version 2 onto them. For some reason, the CS signal wasn't routed to the extra
+ROM sockets, so I had to run two bodge wires across the board. Now the modified
+computer can run all software.
 
 The stock keyboard (its key matrix and key codes) does not match the original
 "Specialist." It behaves predictably only in software that relies on standard
 ROM routines. In most games, the arrow key functions end up mapped to other,
-awkwardly placed keys. On top of that, the keys are very stiff—the rubber has
-likely hardened over time, feeling as rigid as a car tire. The keycaps also
-wobble in every direction under your finger like an analog stick, though it
-doesn't actually get in the way of typing. Instead of a plastic film membrane,
-the keyboard uses thin fiberglass (textolite).
-
-Otherwise, this is the coolest and best-looking "Specialist" I have ever seen.
+awkwardly placed keys. On top of that, the keys themselves are very stiff—the
+rubber has likely hardened over time like a car tire. The keycaps also wobble in
+every direction under your finger like analog joysticks, though it doesn't
+actually get in the way of typing. Instead of a plastic film membrane, the
+keyboard uses thin fiberglass (textolite).
 
 I piggybacked an extra K565RU5 RAM chip on top of an existing one, which
 boosted the color count to 8. This required running two more wires.
@@ -37,3 +35,6 @@ the CS signal was routed across the board to this chip, along with a whole
 ribbon cable leading to an SD card controller. This mod doesn't look quite as
 neat, but it's well worth it. It is now a maxed-out "Specialist," great not
 only for gaming, but for software development as well.
+
+Otherwise, this is the coolest and best-looking "Specialist" I have ever seen.
+
