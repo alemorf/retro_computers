@@ -4,8 +4,175 @@ Year	≤1990
 RAM	64 KB
 ROM	20 KB
 CPU	K580VM80A 2.2 MHz
-Graph	768x256x2, 384x256x4, 15 colors palette
+Graph	768×256×2, 384×256×4, 15 colors palette
 Sound	1 bit
 In ROM	Basic, Monitor, Disassembler, CP/M BIOS for local network
 
-TODO
+The "Iskra 1080 Tartu" is a Soviet home computer designed and manufactured by
+the Schetmash production association in Kursk. The exact start date of
+production is unknown, and my unit dates back to 1990.
+
+The machine runs on a K580VM80A processor clocked at 2.2 MHz. It has 64 KB of
+RAM, all of which is accessible. The video adapter uses 12 KB or 24 KB of this
+memory, leaving 52 KB or 40 KB for user programs and data. The video hardware
+supports three graphics modes: two low-resolution modes (384×256 in 2 or 4
+colors) and one high-resolution mode (768×256 in 2 colors). The computer runs
+fastest in the 384×256 2-color mode. Colors are chosen from a 15-color palette.
+To switch between the 384 and 768 resolutions, you need to flip a microswitch
+on the rear panel of the case. The 20 KB ROM contains BASIC, a Monitor, a
+Disassembler, and a CP/M BIOS. The PCB includes unpopulated footprints for a
+KR580VV51 serial port chip and a KR1818VG93 floppy disk controller. Signals for
+connecting additional RAM and an alternate ROM are routed to the expansion
+connector.
+
+The computer was released in several configurations under different names:
+"Iskra 1081," "Iskra 1083," and "Iskra 1084." I have never seen or heard of any
+of these variants. According to the user manual, the "Iskra 1081" shipped with
+two joysticks and a ROM cartridge, while the "Iskra 1083" came with IRPS
+(serial) and FDD cables. This implies that the mainboard was fitted with a
+serial port chip and possibly a floppy controller. However, an illustration in
+the manual shows the floppy controller in two forms: built onto the mainboard
+and as an external card plugging into the expansion slot. The specialists from
+Tartu know nothing about these floppy controllers. The "Iskra 1084" shipped
+with IRPS, FDD, and LAN cables (a local network cable linking computers via
+their parallel ports).
+
+The word "Tartu" was added to the name because specialists from Tartu
+University were brought in to help design the computer. Back in 1984, they had
+built a computer called Tartu for running CP/M; it could only produce a
+monochrome image. Its creators were invited to participate in developing the
+"Iskra 1080," and a number of hardware solutions along with the Tartu firmware
+formed its foundation.
+
+At Schetmash's request, the Tartu team adapted a BASIC interpreter for the
+"Iskra 1080" (or ensured compatibility with an existing dialect). The user
+manual claims compatibility with the BASIC of the "Korvet PK8010," but in
+reality their command sets differ—for example, the "Iskra" lacks the INKEY$
+statement. The machines also have different screen resolutions, color counts,
+RAM sizes, and CPU clock speeds, so there is no full compatibility. On the
+bright side, the cassette tape recording format is identical to that of the
+"Korvet PK8010" and MSX computers—at the very least, you can load programs from
+tape.
+
+The Tartu engineers added color support, though only halfway. BASIC graphics
+commands such as PSET, LINE, CIRCLE, and PAINT can draw in color, yet scrolling
+the screen turns color graphics into garbage. This happens because the color
+video mode is organized into two bitplanes, while the screen-scrolling routine
+only shifts one of them. For the same reason, the PRINT statement cannot output
+colored text.
+
+The 768×256×2 graphics mode is not supported by the stock firmware, and I have
+never seen a single program written for it.
+
+The Tartu developers also built part of the CP/M operating system into the
+firmware. If you connect the parallel port of the "Iskra 1080" to an IBM PC's
+parallel port using a special cable and run a dedicated utility on the PC, CP/M
+boots on the "Iskra." It operates using a floppy disk image stored as a file on
+the IBM PC's hard drive. The only mention of this feature in the user manual is
+the pinout of the side expansion connector. I wrote a replica of that IBM PC
+host program, except mine runs on an STM32F401 microcontroller reading from an
+SD card.
+
+A standout feature of this computer is its stylish case. Its flat, rectangular
+body with rounded corners resembles Apple, Xiaomi, Huawei, and other modern
+devices—the silhouette was well ahead of its time. The low-profile white and
+gray keycaps look great; that shade of gray stayed fashionable for years and
+still looks serious today. You can feel a designer's touch in the key legends
+and font sizing. Not only do the keys look good, they feel wonderful to type
+on—they use reed switches. The keyboard looks remarkably modern for an 8-bit
+computer, featuring a QWERTY layout along with NUM LOCK and CAPS LOCK keys and
+their corresponding LEDs. It is a shame there is no RUSSIAN indicator LED—even
+though IBM PC keyboards never had one, adding such an LED to the "Iskra" would
+have been a nice touch.
+
+The red reset key is surrounded by a protective bezel to prevent accidental
+presses—it looks like a nuclear reactor emergency shutdown button. Pressing
+reset does not wipe the memory; it simply returns you to BASIC or the Monitor.
+I am not a big fan of the protrusions on the case (a cylinder and small cubes).
+The cylinder houses the magnet of the built-in speaker—likely a design choice
+to keep the overall case height down—while the cubes conceal ventilation slots.
+The side profile of the enclosure has a complex shape with a central groove,
+much like the Death Star. Connector labels on the rear panel are molded in
+relief rather than painted on, and the inside of the case is coated with
+conductive paint to shield against high-frequency interference. I also loved
+the wide blue connectors: back in the late '80s, connectors like those were
+only seen on sophisticated computing equipment—that was what high technology
+looked like.
+
+Another interesting quirk of the "Iskra 1080" is its character generator. The
+Cyrillic letters follow the main GOST encoding, while the remaining glyphs are
+scattered chaotically, including the box-drawing characters. As a kid, I tried
+using them to draw my own Norton Commander interface, only to discover that
+character output always leaves a 2-pixel vertical gap between lines, breaking
+continuous frames into separate rows. Moreover, two box-drawing characters are
+duplicated while two are missing—an oversight by the designers.
+
+The machine also holds some intriguing details for programmers and hardware
+engineers. Fitting 20 KB of ROM and 64 KB of RAM simultaneously into a 64 KB
+address space is impossible. Typically, 8-bit computers solve this with memory
+banks switched by writing a value to a special register. The "Iskra 1080" uses
+memory banking as well, except it switches automatically depending on where
+code is executing from. A program residing at addresses 0000h–0C7FFh has access
+to all of RAM, though it cannot read the ROM. Executable code cannot be placed
+in RAM above 0C7FFh, as attempting to execute instructions there maps ROM in
+place of RAM, causing the CPU to run firmware code instead. In practice, this
+limitation is barely noticeable because the upper memory region is occupied by
+the video buffer anyway, and there is rarely any reason to store executable
+code inside video RAM.
+
+Another notable design feature on the mainboard is the use of ten 2 KB one-time
+programmable (OTP) ROM chips. To reduce the load on the power supply, power is
+applied to a given ROM chip only at the exact moment it is being read.
+
+The widest connector on the rear panel exposes the system bus, while the side
+connector provides a parallel port for attaching a printer, a serial adapter,
+an IBM PC acting as a file server, or linking machines into a local network.
+
+Very few programs have survived for this computer. I have listed all of them in
+the software section, complete with screenshots, brief descriptions, BASIC
+source listings, and disassemblies of the machine-code programs.
+
+While the main computer schematic, documentation, and a software tape were
+eventually found, the schematic for the built-in floppy controller was missing.
+I had to reverse-engineer it from the PCB by tracing every connection and
+identifying the ICs. It was a lot like solving a crossword puzzle. Figuring out
+what the 40-pin chip was turned out to be easy, since different ICs have power
+wired to different pins. Probing with a multimeter showed pin 20 was ground,
+pin 21 was +5 V, and pin 40 was +12 V. Only the KR1818VG93 floppy controller
+matches that pinout. The remaining logic chips were deduced from how the
+circuit operated.
+
+In my childhood, I had a few more programs than what turned up on the recovered
+cassette. I remember a gorgeous promotional demo written in BASIC with graphics
+and music—featuring a vector-style drawing of a lion cub and playing the
+Lambada melody. That demo ran continuously on the computer while it sat on
+display in the store. I am still searching for those programs.
+
+The lack of Tetris is what prompted me to write my own version for the "Iskra
+1080" recently (you can read more about it in my software section). I borrowed
+the graphics for it from the IBM PC version.
+
+I also received a letter from the computer's lead software developer, Olev
+Toom:
+
+"Initially (1983–1984), the Tartu computer was created at Tartu University.
+Leo-Henn Humal was the chief electronics designer, while yours truly wrote
+most of the software (with help from colleagues, of course). I wrote the bulk
+of the Monitor, the disassembler, and the BIOS for the CP/M operating system.
+We also adapted a version of BASIC to run from ROM.
+
+Our goal was to build a simple monochrome machine capable of running CP/M and
+all the software written for it.
+
+The Tartu computer was produced in small batches in Estonia.
+
+I don't recall how we got in touch with the Schetmash plant in Kursk, but they
+took an interest in our machine. However, several changes had to be made for
+production. First, a color display had to be added. Second, our version of
+BASIC had to be merged with several others. There were quite a few such
+modifications. The resulting 'Iskra 1080 Tartu' differed from the original
+Tartu, though not drastically.
+
+I looked inside the ROM and found a lot of the code I had written back
+then—which made me very happy :)."
+
