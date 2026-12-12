@@ -5,35 +5,64 @@ RAM	16 - 32 KB
 ROM	2 KB
 CPU	K580VM80A 1.7 MHz
 Text	64x25x2
-Graph	128x62x2
+Graph	128x60x2
 Group	Radio-86RK
 
-The Radio 86RK computer appeared in the form of diagrams in Radio magazine in
-1986 (No. 4-6). It was a very simple computer: 9 large chips, 11 small ones, and
-8 memory chips. Some chips could not be installed.
+The "Radio-86RK" is a Soviet DIY home computer for self-assembly. It first
+appeared as schematics, PCB layouts, and hex dumps in "Radio" magazine in
+1986 (No. 4–6). It was a very simple machine: 9 large ICs, 12 small ones,
+and 8 memory chips. Some of the chips could even be left unpopulated.
 
-The computer is simple, because the video is assembled on the i8275 and i8257
-chips. Those chips can show color video mode, but for the sake of simplicity,
-this feature was not used in Radio 86RK.
+The computer was simple because its video controller was built around the
+KR580VG75 (an Intel 8275 clone) and KR580VT57 (an Intel 8257 clone) chips.
 
-The i8275 chip can only display the text mode using only 128 characters. The
-character generator of Radio 86RK contains english and russian letters, but the
-small character generator was only enough for capital letters. There are no
-lowercase letters. Also, 16 pseudo-graphic symbols were placed in the character
-generator, dividing the familiarity in half in width and height. Thanks to them,
-it is possible to implement pseudo-graphic mode 128x62.
+The computer displays only monochrome text. The stock firmware uses only the
+64x25 mode with an 8-pixel character height and a 2-line gap between text
+rows. However, the KR580VG75 chip allows configuring other modes as
+well—for example, 64x30 without gaps between rows for semigraphics.
 
-The video adapter slowed down the processor unpredictably while reading the RAM,
-so the program execution time could not be calculated. And this is necessary for
-the correct operation of the program for loading and saving to a tape recorder.
-Therefore, during boot from the tape recorder, the video controller turned off
-and the user see a black screen.
+Color output could have been achieved with a minor hardware modification,
+but to keep the circuit simple, this was omitted in the "Radio-86RK." The
+KR580VG75 chip allows assigning several attributes to each character cell.
+Three of them—HLGT (highlight) and GPA0, GPA1 (general-purpose attributes)—are
+routed to external pins on the VG75 chip and can drive 8 different colors.
+This is how color was implemented in the "Apogey BK01C," for instance.
 
-A little later, many factories decided to produce this computer. Moreover, they
-were released in different cases with different keyboards and under different
-names: Radio 86RK, Krista, Partner 01.01, Microsha, Electronica KR, Spectr 001,
-Micro 88, Geofit, Elix-89, Quantor BK, Apogey BK01, Alfa BK ... Some computers
-were significantly expanded, for example, 56 kB of RAM, a three-channel sound
-generator were installed in Apogey BK01C, color was added and a 192×128
-pseudographic mode was added (against 128×62 for the original computer). Most of
-the 86RK computers produced were not compatible with each other.
+The "Radio-86RK" character generator contains both Latin and Cyrillic
+letters, but its small ROM only had enough space for uppercase characters—
+there are no lowercase letters. It also includes 16 semigraphic glyphs that
+divide each character cell into 4 parts, enabling a 128x60x2 semigraphic
+resolution.
+
+The video adapter stalled the CPU unpredictably while reading from RAM,
+making it impossible to calculate exact program execution times—something
+required for reliable cassette tape loading and saving routines. Consequently,
+during tape operations, the video controller was turned off and the user
+saw a blank black screen.
+
+A little later, numerous factories began manufacturing this computer. They
+released it in different cases, with different keyboards, and under various
+names: "Radio-86RK," "Krista," "Partner 01.01," "Microsha,"
+"Electronica KR-03," "Spektr-001," "Mikro-88," "Apogey-BK01C," "Alfa-BK,"
+"Geofit," "Elix-89," "Kvantor BK," and others. Some models were
+significantly expanded—for example, the "Apogey-BK01C" featured 64 KB of RAM
+(56 KB usable), a three-channel sound generator, color output, and a 192x128
+semigraphic mode (compared to 128x60 on the original machine). Most of the
+86RK clones produced were not compatible with one another.
+
+*** The Math Behind the Text Modes ***
+
+The KR580VG75 chip allows configuring various text modes—for instance, 64x36
+with an 8-pixel character height: 36x8 = 288 scanlines, matching the 288p50
+standard, plus 3 vertical retrace rows, giving (36+3)x8 = 312 lines per
+frame, also right on standard.
+
+The specs table above lists the "lazy" semigraphic resolution, which requires
+minimal effort from the programmer. The character height is changed from 10
+to 8 pixels while keeping the row count at 31. That way, there is no need
+to resize or relocate the video buffer in memory. The frame rate increases
+from 15,625 / 31 / 10 = 50.4 Hz to 15,625 / 31 / 8 = 63 Hz. A TV interprets
+this video signal not as 288p50, but as 240p60. With 240 / 8 = 30
+visible text rows, you get a 64x30 text resolution and a 128x60 semigraphic
+resolution.
+

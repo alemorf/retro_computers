@@ -1,15 +1,15 @@
-Apogey BK01C
+Apogey-BK01C
 
 Year	1988
 RAM	52 KB
 ROM	4 KB
 CPU	K580VM80A 1.7 MHz
-Text	64x25x8, 64x31x8
+Text	64x25x8
 Graph	192x102x8
 Sound	K580VI53 3 channels
 Group	Radio-86RK
 
-The Apogey BK-01 is a Soviet home computer, an improved version of the
+The Apogey-BK01 is a Soviet home computer, an improved version of the
 Radio-86RK. In the Apogey, the RAM was expanded to 52 KB, and a three-channel
 sound generator (the KR580VI53 chip) was added along with an alternative
 character generator featuring a 6×4 pixel character size. In this mode, the
@@ -17,11 +17,11 @@ character cell height is programmatically reduced to 4 dots (51 visible lines
 out of 64 at a 51 Hz refresh rate), allowing for semigraphics at a resolution
 of 192×102 or even 384×204 pixels with clever use of the character generator.
 
-There are two versions of the computer: the Apogey BK-01 and the Apogey BK-01C.
-The BK-01C model adds 8 colors: the screen displays either colored characters
+There are two versions of the computer: the Apogey-BK01 and the Apogey-BK01C.
+The BK01C model adds 8 colors: the screen displays either colored characters
 on a black background or black characters on a colored background. In
 semigraphics mode, this provides two colors per 3×2 dot matrix, one of which
-must be black. The base Apogey BK-01 remains monochrome, featuring only
+must be black. The base Apogey-BK01 remains monochrome, featuring only
 increased background brightness (which affects the character simultaneously).
 The screen can display 4 shades: black (background), dark gray (bright
 background), light gray (character), and white (bright character).

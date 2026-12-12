@@ -4,9 +4,42 @@ Year	1987
 RAM	32 KB
 ROM	2 KB
 CPU	K580VM80A 1.7 MHz
-Graph	128x62x2
+Graph	128x60x2
 Text	64x25x2
 Sound	K580VI53
 Group	Radio-86RK
 
-TODO
+The "Microsha" is a "Radio-86RK" clone equipped with 32 KB of RAM and sound
+powered by the K580VI53 timer chip.
+
+The "Microsha" was designed by the creators of the "Micro-80" computer:
+Gennady Zelenko (engineer), Sergey Popov (engineer), and Viktor Panov (who
+came up with the name), joined by two students—Dmitry Gorshkov (programmer)
+and Yuri Ozerov (circuit designer). Development took place at MIEM (Moscow
+Institute of Electronic Machine Building), while the production schematics were
+refined by the Lianozovo plant's design bureau. The "Microsha" was
+manufactured from 1987 to 1992: initially at the Lianozovo Electromechanical
+Plant, and later also at the Kovylkino Electromechanical Plant—both part of
+the "Utyos" production association.
+
+Sergey Popov, one of the creators of the "Radio-86RK," writes in his history
+of these machines: "Microsha, as it is known today, is—by a strange twist of
+fate—simultaneously both the son and the father of the RK86."
+
+The "Microsha" and the "Radio-86RK" were developed side by side: the
+"Radio-86RK" was intended for publication in "Radio" magazine, whereas the
+"Microsha" was designed for factory mass production. The name "Microsha" is a
+portmanteau of "MIKROkompyuter SHkolA" (Microcomputer School), and it
+actually predates the "Radio-86RK" name. The designers wanted to build a
+computer for schools, though it never made it into classrooms save for a few
+isolated cases.
+
+Curiously, the "Microsha" and the "Radio-86RK" turned out to be incompatible
+with each other. They used different cassette tape recording formats and
+different memory-mapped addresses for peripheral devices. As a result, most
+"Radio-86RK" software will not run on the "Microsha," and vice versa.
+
+A floppy disk controller was commercially produced for this machine. Someone
+gifted me a replica of it, and you can see the original controller in the
+photos below.
+

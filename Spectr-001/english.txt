@@ -4,8 +4,8 @@ Year	1990
 RAM	32 KB
 ROM	2 KB
 CPU	K580VM80A 1.7 MHz
-Text	64x25x2, 64x31x2
-Graph	128x62x2
+Text	64x25x2
+Graph	128x60x2
 Group	Radio-86RK
 
 Spektr-001 is a standard Radio-86RK computer with the modest capabilities

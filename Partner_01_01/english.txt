@@ -5,7 +5,7 @@ RAM	64 KB
 ROM	16 KB
 CPU	K580VM80A 1.7 MHz
 Graph	128×124×2
-Text	64×25×2, 64×31×2
+Text	64×25×2
 Sound	K580VI53
 Group	Radio-86RK
 
