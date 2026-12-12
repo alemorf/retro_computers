@@ -1,10 +1,51 @@
 Lvov PK-01
 
-Year	1986
-RAM	64 KB
-ROM	16 KB
-CPU	K580VM80A 2.2 MHz
-Graph	256x256x4, 8 colors palette
-In ROM	Basic
+Year      1986
+RAM       64 KB
+ROM       16 KB
+CPU       K580VM80A 2.2 MHz
+Graphics  256x256x4, 8-color palette
+In ROM    BASIC
 
-TODO
+The Lvov PK-01 is a Soviet home computer. Its distinctive feature is 256x256
+graphics with 4 colors from an 8-color palette. After turning the computer on,
+the title "Lvov PK-01" is slowly drawn on the screen, and then BASIC launches.
+Moreover, BASIC is copied from ROM to RAM and executes from RAM. Many games
+were released for the Lvov PK-01.
+
+This computer's video adapter unevenly slows down the CPU. This sometimes gets
+in the way: you cannot write your own tape loading routine, and you cannot
+write your own sound output routine. You have to use the ROM routines.
+
+The palettes are fixed. The programmer selects one of 7 hardcoded sets of four
+colors (via port C1h).
+
+The video adapter's resolution is 256 by 256 pixels, but the computer's
+documentation recommends using only 200x225 pixels. The reason is that the
+computer uses a 20 MHz crystal oscillator. The 5 MHz pixel clock is obtained by
+dividing 20 MHz by 4. At this pixel clock, only 5,000,000 / 15,625 * 0.75 = 240
+pixels are guaranteed to be displayed horizontally on the screen.
+
+If the engineers had used a 22.5 MHz crystal oscillator, the CPU frequency
+would have been at its maximum of 2.5 MHz instead of 2.2 MHz, and all 256
+pixels would have been displayed on the screen. A width of 22,500,000 / 4 /
+15,625 * 0.75 = 270 pixels would have been guaranteed.
+
+Out of 64 KB of RAM, 16 KB is occupied by video memory, leaving 48 KB of RAM
+for programs to work with. And here the computer has an interesting feature—two
+address space maps. One map has no video memory, while the other has only a
+third of the RAM connected, and part of the address space is not connected
+anywhere at all.
+
+               port C2h = 2  port C2h = 0
+0000h - 3FFFh  RAM 0         Not connected
+4000h - 7FFFh  RAM 1         RAM 3, Video
+8000h - BFFFh  RAM 2         RAM 2
+C000h - FFFFh  ROM           ROM
+
+The computer was developed in 1986 at the Lviv Polytechnic Institute by
+Associate Professor Volodymyr Yakovych Puida, manufactured by the Lviv
+Production Association named after V. I. Lenin, and sold for 750 rubles. Later,
+the Lvov PK-02 model was released. The Lvov PK-03 model existed only as a
+prototype.
+
