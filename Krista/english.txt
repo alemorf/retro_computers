@@ -3,7 +3,7 @@ Krista
 Year	1986
 RAM	32 KB
 ROM	2 KB
-CPU	K580VM80A 1.7 MHz
+CPU	K580VM80A 1.77 MHz
 Graph	128x60x2
 Text	64x25x2
 Sound	K580VI53
@@ -39,7 +39,7 @@ resolution is 64×51 characters (with a character cell 4 pixels high), meaning
 any picture you draw with the pen will only be 64×51 characters in size.
 
 Using semigraphic characters, the computer can display images at a resolution
-of 128×62 dots, though it cannot detect the light pen's coordinates with that
+of 128×60 dots, though it cannot detect the light pen's coordinates with that
 level of precision.
 
 Despite these limitations, the "Krista" is a unique and fascinating machine in

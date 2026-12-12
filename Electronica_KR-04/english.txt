@@ -15,7 +15,7 @@ designers manage to produce true graphics on it?
 
 The original "Radio-86RK" uses a fixed 128-character generator with 6×8 dot
 cells. It lacks lowercase letters, though it includes semigraphic glyphs that
-enable a 128×62 2-color graphics mode.
+enable a 128×60 2-color graphics mode.
 
 The "Electronica KR-04," by contrast, features a 2,048-character generator with
 8×8 dot cells—or 4×8 dot cells using 4 colors chosen from a 64-color palette.
@@ -48,7 +48,7 @@ Built on top of these graphics modes are software-rendered text modes of 40×25
 spacing.
 
 Beyond graphics, the "Electronica KR-04" outperforms a stock "Radio-86RK" across
-the board: the CPU runs at 2.5 MHz instead of 1.7 MHz, and RAM is expanded to
+the board: the CPU runs at 2.5 MHz instead of 1.77 MHz, and RAM is expanded to
 62 KB versus 16 or 32 KB. A 2 KB ROM bank is permanently mapped to addresses
 F800h–FFFFh, while all controllers in the "Electronica KR-04" are moved out of
 memory space into dedicated I/O port space. Software compatibility with the

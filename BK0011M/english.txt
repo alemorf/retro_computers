@@ -31,23 +31,23 @@ original keyboard and an "M" sticker placed over the badge.
 A wide variety of operating systems exist for the "BK-0011M":
 
 * BK-11 — the official OS included with the computer, an adapted version of
-  DEC RT-11.
+DEC RT-11.
 
 * ANDOS, DX-DOS — systems using the MS-DOS-compatible FAT12 file system.
-  Floppy disks and hard drive partitions could be read on regular IBM PCs.
+Floppy disks and hard drive partitions could be read on regular IBM PCs.
 
 * ANDOS — the most popular OS on the platform, running on both the "BK-0010"
-  and "BK-0011M."
+and "BK-0011M."
 
 * MK-DOS, AO-DOS, NORD, Turbo-DOS — systems using the MicroDOS format,
-  inherited from early disk OSes for the "BK-0010." AO-DOS stood out with its
-  advanced scripting language and a Norton Commander-style file manager.
+inherited from early disk OSes for the "BK-0010." AO-DOS stood out with its
+advanced scripting language and a Norton Commander-style file manager.
 
 * DX-DOS — an OS closely resembling MS-DOS that redirected cassette tape calls
-  to disk, allowing legacy tape software to run from floppy without
-  modification.
+to disk, allowing legacy tape software to run from floppy without
+modification.
 
 * CSI-DOS — an unusual OS featuring its own file system, a RAM disk, the
-  X-Shell graphical windowing environment, and built-in support for the
-  AY-3-8910 sound chip and Covox.
+X-Shell graphical windowing environment, and built-in support for the
+AY-3-8910 sound chip and Covox.
 
