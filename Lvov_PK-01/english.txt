@@ -43,8 +43,8 @@ anywhere at all.
 8000h - BFFFh  RAM 2         RAM 2
 C000h - FFFFh  ROM           ROM
 
-The computer was developed in 1986 at the Lviv Polytechnic Institute by
-Associate Professor Volodymyr Yakovych Puida, manufactured by the Lviv
+The computer was developed in 1986 at the Lvov Polytechnic Institute by
+Associate Professor Vladimir Yakovlevich Puida, manufactured by the Lvov
 Production Association named after V. I. Lenin, and sold for 750 rubles. Later,
 the Lvov PK-02 model was released. The Lvov PK-03 model existed only as a
 prototype.
