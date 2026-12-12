@@ -4,8 +4,109 @@ Year	1989
 RAM	64 KB
 ROM	4 KB
 CPU	K580VM80A 2.5 MHz
-Graph	512x192x2, 256x192x16, sprites, 256 colors palette
-Text	32x27x16, 64x27x2
+Graph	512×192×2, 256×192×16, 512×212×2, 256×212×16, sprites, 256 colors palette
+Text	32×27×16, 64×27×2
 Sound	K580VI53 3 channels with volume
 
-TODO
+The "PK8002 Elf" is a Soviet home computer. What makes it interesting? No other
+Soviet home computer featured hardware sprites except this one. It also boasts
+respectable graphics capabilities: a 256×212 video mode with 16 colors chosen
+from a 256-color palette, a monochrome 512×212 graphics mode, and a hardware
+text mode. For audio, it includes a three-channel sound system with 3 square-wave
+generators (KR580VI53), master volume control, and a noise generator.
+
+*** Sprites ***
+
+Sprites are hardware acceleration for rendering images on screen. The CPU does
+not need to copy every single pixel into video memory itself—it simply tells the
+video controller the coordinates where the image should appear on screen. In
+other words, instead of plotting 100 individual pixels, the CPU outputs 100
+complete images.
+
+Video memory remains untouched—the sprite is never drawn into it. Video RAM
+holds only the background image, over which these graphics—called sprites—are
+displayed on the fly. Sprites are not just rectangular blocks; they can include
+transparent areas and take any shape.
+
+Sprites are your player character, enemies, bullets, explosions... everything
+that moves across the background.
+
+The advantages of sprite technology shine when you need to move an image to
+another spot on screen. The CPU only has to change a single number—one
+coordinate—for the graphic to move. There is no need to restore the background
+behind it because video memory was never altered. Graphics rendering speeds up
+a hundredfold.
+
+Sprites were used in game consoles from the very beginning—they powered the
+Atari 2600 ("Rambo"), NES ("Dendy"), and Sega Genesis (Sega Mega Drive). That is
+why console games look so fast-paced and colorful. On computers, sprites were
+rarer, appearing mostly on gaming-oriented machines—for example, on the most
+popular Western and Eastern home computers: the American Commodore 64 and the
+Japanese MSX standard machines.
+
+That covers the West and the East, but what about Europe and the USSR? We had
+the ZX Spectrum, and the ZX Spectrum had no sprites. When the ZX Spectrum was
+created, Britain was just as cash-strapped as the USSR in the '90s. People
+could not afford to pay for large, complex custom chips or a hundred discrete
+logic ICs.
+
+Dedicated sprite chips were not manufactured in the USSR either. Companies
+capable of designing custom integrated circuits for their computers weren't
+thinking about games. Building a complex, expensive computer just for gaming—what
+nonsense! Better to put two CPUs in for number crunching (like in the UKNC) than
+a dedicated gaming graphics processor.
+
+*** About the Computer ***
+
+To supply the machine with games—specifically games written for sprite
+hardware—it was designed to resemble MSX computers as closely as possible.
+Building a fully MSX-compatible Soviet computer was impossible because none of
+the three key MSX chips (the Z80 CPU, TMS99x8 video controller, and AY-3-8910
+sound synthesizer) were produced domestically.
+
+Instead of a Z80, the "PK8002 Elf" used a previous-generation i8080 CPU—more
+precisely, its Soviet clone, the KR580VM80A. The KR580VM80A runs slower and has
+fewer registers, instructions, and addressing modes, along with different
+interrupt handling... Consequently, MSX games written for the Z80 had to be
+disassembled, thoroughly analyzed, and rewritten to run on the KR580VM80A.
+
+(A questionable choice, considering Z80 chips were already starting to appear
+in the country.)
+
+The video controller was built out of discrete logic ICs—the computer's circuit
+contains 140 chips! There is no full hardware compatibility with the MSX video
+controller: since games had to be ported anyway, spending extra chips on strict
+compatibility made no sense.
+
+The video compatibility issue was partially eased by the fact that many great
+MSX games interacted with the video hardware solely through ROM routines.
+
+The video controller's capabilities ended up somewhere between MSX1 and MSX2.
+The computer displayed text modes of 32×24 in 16 colors at 60 Hz or 32×27 in 16
+colors at 50 Hz, with the 16 colors chosen from a 256-color palette. Background
+and foreground colors could be assigned independently to each character scanline
+(an 8×1 pixel block). The character generator held 864 glyphs, allowing the
+entire screen to be filled with unique characters to simulate a 256×192 or
+256×212 bitmap graphics mode. That served as the background—and on top of it sat
+the sprites.
+
+Up to 64 three-color sprites ranging from 16×2 to 16×212 pixels could be
+displayed over the background, with the fourth sprite color being transparent.
+
+A graphics mode displaying only 4 colors on screen was also supported, where
+every individual pixel could be set to any of those colors. Another mode offered
+just 2 colors at double the horizontal resolution—512×192 or 512×212.
+
+It was also possible to switch between 4 video memory pages.
+
+The computer's audio was implemented using discrete logic chips, a KR580VI53
+timer, and a KR572PA1A DAC. The programmer sets the frequencies of the
+KR580VI53 channels and can also enable a noise generator: the noise sampling
+rate is controlled by the third channel of the KR580VI53, and the noise itself
+replaces that third channel. The channels are then mixed in fixed proportions,
+and master volume is adjusted via the KR572PA1A.
+
+The computer's ROM contains a "Monitor" program.
+
+The "PK8002 Elf" was developed in 1989 at NIISchetMash in Moscow (led by M. P.
+Drozdov, with T. M. Mukhamedeev as the second key developer).
