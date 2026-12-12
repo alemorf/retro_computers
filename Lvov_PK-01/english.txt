@@ -7,6 +7,7 @@ CPU       K580VM80A 2.2 MHz
 Graphics  256x256x4, 8-color palette
 In ROM    BASIC
 
+
 The Lvov PK-01 is a Soviet home computer. Its distinctive feature is 256x256
 graphics with 4 colors from an 8-color palette. After turning the computer on,
 the title "Lvov PK-01" is slowly drawn on the screen, and then BASIC launches.
@@ -31,17 +32,15 @@ would have been at its maximum of 2.5 MHz instead of 2.2 MHz, and all 256
 pixels would have been displayed on the screen. A width of 22,500,000 / 4 /
 15,625 * 0.75 = 270 pixels would have been guaranteed.
 
-Out of 64 KB of RAM, 16 KB is occupied by video memory, leaving 48 KB of RAM
-for programs to work with. And here the computer has an interesting feature—two
-address space maps. One map has no video memory, while the other has only a
-third of the RAM connected, and part of the address space is not connected
-anywhere at all.
+The computer has 48 KB of working memory, 16 KB of video memory, and 16 KB of
+ROM—80 KB of memory in total. To work with this amount of memory, the
+engineers created two address space maps:
 
-               port C2h = 2  port C2h = 0
-0000h - 3FFFh  RAM 0         Not connected
-4000h - 7FFFh  RAM 1         RAM 3, Video
-8000h - BFFFh  RAM 2         RAM 2
-C000h - FFFFh  ROM           ROM
+Memory map: 48 KB of working RAM, 16 KB of ROM — enabled by writing 2 to
+port C2h.
+
+Memory map: 16 KB not connected, 16 KB of video memory, 16 KB of program RAM,
+16 KB of ROM — enabled by writing 0 to port C2h.
 
 The computer was developed in 1986 at the Lvov Polytechnic Institute by
 Associate Professor Vladimir Yakovlevich Puida, manufactured by the Lvov
