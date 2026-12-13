@@ -1,11 +1,96 @@
 Poisk
 
-Year	1991
-RAM	128 - 512 KB
-ROM	8 KB
-CPU	K1810VM88 5 MHz
-Graph	320x200x4, 560x200x3, 640x200x2
+Year	1989
+RAM	128–512 KB
+ROM	8–16 KB
+CPU	KM1810VM88 5 MHz
+Text	40x25x4, 80x25x3
+Graph	320×200×4, 640×200×2
 Sound	K580VI53
 Group	IBM PC
 
-TODO
+The "Poisk" is an IBM PC-compatible Soviet home computer. Its defining feature
+is software emulation of text video modes, as its video adapter natively
+supports only CGA graphics modes.
+
+Soviet engineers were tasked with creating the simplest possible computer
+capable of running IBM PC software. Designing the motherboard and floppy disk
+controller was straightforward enough: nearly all programs accessed the floppy
+drive through the operating system or BIOS, so building a 100% hardware clone of
+the IBM PC was unnecessary. Video hardware, however, was a major headache.
+MS-DOS did not act as an intermediary between applications and the display
+hardware—a role handled today by DirectX or GDI in Windows—so every program had
+to communicate with the video adapter directly.
+
+The CGA adapter, which was the IBM PC standard at the time, was larger and more
+complex than the video hardware in most other computers, yet its graphical
+capabilities were inferior. It lacked hardware acceleration, sprites, smooth
+scrolling, a customizable palette, and loadable fonts. Even the bare minimum of
+features it did offer came with flaws: the 80×25 16-color text mode suffered
+from interference ("snow"), and graphics modes used interlaced memory
+addressing due to the primitive MC6845 controller chip.
+
+The MC6845 is a CRT controller IC that generates video memory read addresses and
+sync signals for the monitor. It is a versatile chip with numerous registers
+designed to adapt it to different computers, monitors, screen resolutions,
+clock rates, and video standards.
+
+For a CGA card specifically, most of these parameters were fixed—for instance, a
+15 kHz horizontal scan rate and a 60 Hz refresh rate. Altering them could even
+damage the monitor: on some displays, lowering the horizontal frequency caused
+high voltage to spike, burning out components. Programmers were never meant to
+tweak the chip's registers directly and were expected to use standard video BIOS
+routines instead. However, because direct hardware access was possible,
+programmers took advantage of it—especially since IBM left several CGA features
+unexposed in the BIOS. Through the BIOS, a developer could enable the 40×25×16
+and 80×25×16 text modes as well as the 320×200×4 and 640×200×2 graphics modes,
+but IBM omitted at least two great graphics modes: 160×100×16 and 640×200×16
+NTSC (CGA could even display 160×100 in 1,024 colors on an NTSC TV). IBM also
+failed to expose hardware screen scrolling in the BIOS, a feature heavily used
+in games. As a result, programmers configured the MC6845 registers manually,
+making the chip an indispensable part of the IBM PC—an unnecessary complication
+without which games simply wouldn't run.
+
+The designers of the "Poisk" chose to omit the MC6845 altogether. Instead, they
+built the video circuitry like that of most 8-bit home computers: a chain of
+counters, multiplexers, and main RAM shared between the CPU and the video
+adapter. The MC6845 registers were emulated in software: whenever a program
+accessed those registers, a non-maskable interrupt (NMI) was triggered,
+invoking a BIOS routine to perform the requested operation.
+
+To cut costs, the engineers also left out the hardware required for a native
+text mode—all it would have taken was a character generator ROM and a few extra
+address multiplexers. Instead, the "Poisk" emulated text output: writing to
+text video memory (B8000h–BBFFFh) triggered an NMI, causing a BIOS routine to
+draw the corresponding glyph into graphics video memory (BC000h–BFFFFh). A
+dedicated keyboard microcontroller was omitted as well, leaving the main CPU to
+scan the key matrix directly.
+
+The result was an affordable machine, barely more complex than an 8-bit
+computer, yet capable of running IBM PC software.
+
+However, the computer ran noticeably slower than an original IBM PC due to
+memory contention between the CPU and video hardware, circuit simplifications,
+and the overhead of rendering text characters in software. Programs that
+frequently accessed CGA registers slowed down even further. In addition, some
+games failed to recognize the "Poisk" keyboard because the keyboard controller
+was emulated too.
+
+The 40×25×16 text mode was actually backed by the 320×200×4 graphics mode,
+limiting the user to 4 colors instead of 16. Similarly, the 80×25×16 text mode
+was backed by either 640×200×2 or 560×200×3. The latter is a new video mode
+introduced on the "Poisk": in each 8×1 pixel block, the first bit of the byte
+does not set a pixel color (that leftmost dot is always black); instead, it
+selects the palette for the remaining 7 pixels, which can be either
+black-and-white or black-and-pink.
+
+The computer shipped with either 128 KB or 512 KB of onboard RAM, and the
+128 KB model could be upgraded with an external 256 KB or 512 KB memory
+expansion module. Adding a floppy disk controller allowed running MS-DOS and a
+vast library of PC software, while attaching a hard drive controller even made
+it possible to run MS Windows.
+
+The "Poisk" ROM contains only the BIOS. Out of the box, the machine can only
+load programs from cassette tape or an external ROM cartridge; once a floppy
+controller is installed, it can boot from floppy disks.
+
