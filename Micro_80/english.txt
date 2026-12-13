@@ -3,14 +3,14 @@ Micro-80
 Year	1982
 RAM	64 KB
 ROM	2 KB
-CPU	K580IK80 2 MHz, mine K580VM80A 2.5 MHz
+CPU	K580IK80A 2 MHz, mine K580VM80A 2.5 MHz
 Text	64×32×2, mine 64×25×16
 
 The "Micro-80" is the first Soviet DIY computer designed for self-assembly.
 Its schematics and hexadecimal dumps were published in "Radio" magazine,
 starting with the article "The First Step" in issue No. 9/1982. The computer
 was developed by engineers Gennady Zelenko, Sergey Popov, and Viktor Panov,
-with the very first prototype completed back in 1980.
+with the prototype first powered up back in 1979.
 
 The primary goal of the "Micro-80" was to teach Soviet electronics hobbyists
 how to understand and build computers and microprocessor hardware. In each
