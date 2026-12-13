@@ -1,35 +1,43 @@
+Micro-80
+
+Year	1982
+RAM	64 KB
+ROM	2 KB
+CPU	K580IK80 2 MHz, mine K580VM80A 2.5 MHz
+Text	64×32×2, mine 64×25×16
+
 The "Micro-80" is the first Soviet DIY computer designed for self-assembly.
 Its schematics and hexadecimal dumps were published in "Radio" magazine,
 starting with the article "The First Step" in issue No. 9/1982. The computer
 was developed by engineers Gennady Zelenko, Sergey Popov, and Viktor Panov,
 with the very first prototype completed back in 1980.
 
-The primary goal of the "Micro-80" was to teach Soviet electronics hobbyists how
-to understand and build computers and microprocessor hardware. In each magazine
-installment, the authors explained how the next subsystem of the machine
-worked. Only a small fraction of readers managed to build it—yet dozens of
-enthusiasts completed the project across the country.
+The primary goal of the "Micro-80" was to teach Soviet electronics hobbyists
+how to understand and build computers and microprocessor hardware. In each
+magazine installment, the authors explained how the next subsystem of the
+machine worked. Only a small fraction of readers managed to build it—yet
+dozens of enthusiasts completed the project across the country.
 
 The signature feature of the "Micro-80" is its front panel (debug module)
 packed with LEDs and toggle switches, much like classic 1970s minicomputers.
-The "Micro-80" front panel is far more capable than that of the Altair 8800. It
-allows building and debugging the computer stage by stage—long before the video
-adapter and keyboard are even soldered. The panel gives full control over the
-CPU and lets you:
+The "Micro-80" front panel is far more capable than that of the Altair 8800.
+It allows building and debugging the computer stage by stage—long before the
+video adapter and keyboard are even soldered. The panel gives full control
+over the CPU and lets you:
 
 * Monitor the machine in real time—LEDs display the state of the address and
 data buses as well as control signals.
 
 * Read and write memory manually—using toggle switches, you can dial in any
-address, inspect the contents of a memory cell, or enter a machine-code program
-into RAM.
+address, inspect the contents of a memory cell, or enter a machine-code
+program into RAM.
 
 * Generate arbitrary signals on the system bus and test individual boards
 without the CPU.
 
-* Debug software in hardware—single-step through code (one instruction or even
-one machine cycle at a time), set hardware breakpoints at a target address, and
-start execution from any address.
+* Debug software in hardware—single-step through code (one instruction or
+even one machine cycle at a time), set hardware breakpoints at a target
+address, and start execution from any address.
 
 * Use "port 0"—8 LEDs and 8 toggle switches directly accessible from software.
 A program can light up these indicators or read the switch states. Whenever
@@ -37,13 +45,12 @@ port 0 is accessed, the CPU halts until the "READY" button is pressed.
 
 By today's standards, building a "Micro-80" was a monumental undertaking. The
 computer did not use large-scale specialized controller chips like the
-KR580VG75 or KR580VT57. At its core was a K580IK80A processor, while the entire
-rest of the machine was built from discrete K155-series logic ICs and K589AP
-bus transceivers. Memory was implemented using either 1-kilobit K565RU2 or
-16-kilobit K565RU3 DRAM chips, allowing total RAM capacities ranging from 1 KB
-to 64 KB. In total, the circuit contained roughly 120 ICs spread across
-multiple separate boards connected via a common bus, drawing around 100 W from
-the mains.
+KR580VG75 or KR580VT57. At its core was a K580IK80 or K580VM80A processor,
+while the entire rest of the machine was built from discrete K155-series
+logic ICs and K589AP bus transceivers. Memory was implemented using either
+1-kilobit K565RU2 or 16-kilobit K565RU3 DRAM chips, allowing total RAM
+capacities ranging from 1 KB to 64 KB. In total, the circuit contained roughly
+120 ICs spread across multiple separate boards connected via a common bus.
 
 The video adapter supported only a monochrome text mode with a resolution of
 64×32 characters (6×8 pixel cells). However, on consumer TVs of that era, the
@@ -51,14 +58,14 @@ outer rows often spilled beyond the visible screen area, leaving fewer usable
 lines in practice. While there was no true bitmap graphics mode, the character
 generator included semigraphic glyphs enabling a 128×64 dot resolution.
 
-The video adapter had a notable quirk: the CPU could not read back data written
-to video memory. Installing a full 64 KB of RAM solved this issue, as main
-memory then mirrored the video buffer, allowing the processor to read screen
-data from regular RAM. Additionally, whenever the CPU accessed video memory,
-brief interference ("snow") appeared on the screen.
+The video adapter had a notable quirk: the CPU could not read back data
+written to video memory. Installing a full 64 KB of RAM solved this issue, as
+main memory then mirrored the video buffer, allowing the processor to read
+screen data from regular RAM. Additionally, whenever the CPU accessed video
+memory, brief interference ("snow") appeared on the screen.
 
-The native software library for the "Micro-80" was modest, consisting mainly of
-a system "Monitor" and a BASIC interpreter. Later, a modified "Monitor" was
+The native software library for the "Micro-80" was modest, consisting mainly
+of a system "Monitor" and a BASIC interpreter. Later, a modified "Monitor" was
 adapted for the "Micro-80," allowing it to run some software and games from
 the "Radio-86RK."
 
