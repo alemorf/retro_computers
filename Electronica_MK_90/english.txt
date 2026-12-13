@@ -4,35 +4,40 @@ Year	1988
 RAM	16 KB
 ROM	32 KB
 CPU	KA588
-Graph	120x64x2
+Graph	120×64×2
 In ROM	Basic
 
-Electronica MK-90 is a Soviet portable computer. The computer contains 
-monochrome LCD display with a resolution of 120x64 pixels. Contains 
-16 bit processor. More precisely, the multi-chip sectional microprocessor KA588.
-The processor is a several chips. The computer contains 16 kilobytes of RAM 
-and 32 kilobytes of ROM.
+The "Electronica MK-90" is a Soviet pocket computer. In the late 1980s, it
+looked straight out of science fiction: a large 120×64 monochrome LCD, a
+16-bit (multi-chip) processor implementing the PDP-11 instruction set—the very
+same architecture used in the desktop "BK-0010," "UKNC," and "DVK" computers—
+16 KB of RAM, two removable memory modules (precursors to flash drives), the
+ability to run custom machine-code programs, and built-in BASIC. However, it
+also came with an astronomical price tag—3,500 rubles.
 
-When you turn on the power, the computer prompts you to select:
+When powered on, the "Electronica MK-90" prompts you to choose:
 
-1. BASIC - Run the programming language BASIC, which is in ROM computer.
+1. BASIC — launch the BASIC programming language stored in the computer's ROM.
 
-2. SMP0 - Run the program from the memory module 1.
+2. SMP0 — run a program from memory module 1.
 
-3. SMP1 - Run the program from the memory module 2.
+3. SMP1 — run a program from memory module 2.
 
-Two memory modules can be installed in the computer. Memory module store 
-a programs and data. My computer contains 1 module.
+Instead of the cassette tapes common at the time, it uses removable memory
+modules (SMP)—essentially precursors to flash drives. Two modules can be
+installed at once; my unit has one installed.
 
-The memory module contains the same memory chips as the computer itself.
-The memory module contains 5x A573RU10 chips (analog 6216) with a total 
-capacity of 10 kilobytes. This is static memory. It needs electricity to 
-store data. Therefore, a battery is installed in the memory module. Batteries 
-last for half a year. The large chip in the memory module is the controller 
-that communicates with computer over a serial data bus, much like I2C. 
-Chipselect, clock, data lines.
+The memory module is built using the same memory chips as the computer itself:
+five A573RU10 chips totaling 10 KB. Because this is static RAM, it requires
+constant power to retain data, so each module houses a built-in battery that
+lasts for about six months. The large chip alongside them is a controller that
+communicates with the computer over a serial bus very similar to I2C (using
+chipselect, clock, and data lines).
 
-The computer is powered by 4 AA batteries or a power supply. Charger for 
-4x AA batteries and power supply included with a computer.
+The computer runs on four AA rechargeable batteries or an external power supply,
+with both a power adapter and a battery charger included in the box.
 
-For this computer, a color portable printer Electronica MK-92 was produced.
+An "Electronica MK-92" docking station with a portable color printer was also
+produced for the MK-90. It printed on a narrow paper roll in four colors—
+watching it work was amazing.
+
