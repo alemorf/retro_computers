@@ -3,8 +3,54 @@ Electronica MS0511 UKNC
 Year	1987
 RAM	192 KB
 ROM	32 KB
-CPU	KM1801VM2 8 MHz + KM1801VM2 6 MHz
-Graph	640x288x8, 53 colors palette
-Group	PDP11
+CPU	KM1801VM2 8 MHz + KM1801VM2 6.25 MHz
+Graph	640×288×8, 53 colors palette
+Group	PDP-11
 
-TODO
+The "Electronica MS0511" is a Soviet school computer. It is virtually the only
+school computer you wouldn't encounter at home. It was manufactured from 1987
+to 1991, with roughly 300,000 units produced. Production may have continued
+until 1994—there is a photo of an MS-0511 nameplate dated 1994.
+
+The machine is compatible with PDP-11 computers and runs DEC's native RT-11
+operating system. Introduced in 1960, PDP machines were the most popular mini-
+and microcomputers prior to the IBM PC, giving birth to the C programming
+language, the game Tetris, and the UNIX operating system—which can also run on
+the "Electronica MS0511."
+
+This computer is also known as the UKNC, an acronym for "Uchebny Kompyuter —
+Nauchny Tsentr" (Educational Computer — Scientific Center). NPO "Scientific
+Center" was the developer behind the machine, having also designed the BK-001x
+and DVK computers.
+
+What makes the UKNC particularly interesting is its dual-processor architecture:
+it houses two identical KM1801VM2 CPUs. These are Soviet-designed 16-bit
+processors implementing the PDP-11 instruction set, complete with hardware
+16-bit integer multiplication and division.
+
+The first CPU is called the "central processor" and executes user-loaded
+programs. The second is called the "peripheral processor" and normally handles
+I/O routines for the display, keyboard, local network, serial port, printer,
+and floppy drive—though programmers are free to use the peripheral processor
+for their own tasks as well.
+
+For 1987, the computer's video adapter boasts impressive specs: a resolution of
+640×288 with 8 colors chosen from a 53-color palette. The palette can be set
+per scanline, meaning all 53 colors can appear on screen simultaneously, though
+colors within a single line cannot be picked arbitrarily and must come from 16
+fixed color sets. Hardware vertical scrolling is also supported. The system has
+192 KB of RAM, up to 96 KB of which is used by the video adapter.
+
+The computer features an excellent keyboard, a printer port, and a serial port,
+and most units came equipped with a local area network module.
+
+In schools, UKNC machines were linked into a local network. The teacher's
+workstation was fitted with a floppy disk controller and booted the operating
+system from floppy disk, while the student terminals booted over the network.
+
+If you own a UKNC without a floppy controller or a teacher-station emulator (a
+program for an IBM PC), you are limited to loading just a handful of simple
+programs from cassette tape or an MP3 player.
+
+This is one of the few Soviet computers built using custom integrated circuits.
+
