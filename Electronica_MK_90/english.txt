@@ -10,10 +10,11 @@ In ROM	Basic
 The "Electronica MK-90" is a Soviet pocket computer. In the late 1980s, it
 looked straight out of science fiction: a large 120×64 monochrome LCD, a
 16-bit (multi-chip) processor implementing the PDP-11 instruction set—the very
-same architecture used in the desktop "BK-0010," "UKNC," and "DVK" computers—
-16 KB of RAM, two removable memory modules (precursors to flash drives), the
-ability to run custom machine-code programs, and built-in BASIC. However, it
-also came with an astronomical price tag—3,500 rubles.
+same architecture used in the desktop "BK-0010," "BK-0011," "Electronica
+MS0511 UKNC," and "DVK" computers—16 KB of RAM, two removable memory modules
+(precursors to flash drives), the ability to run custom machine-code programs,
+and built-in BASIC. However, it also came with an astronomical price tag—3,500
+rubles.
 
 When powered on, the "Electronica MK-90" prompts you to choose:
 
