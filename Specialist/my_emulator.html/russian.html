@@ -1,58 +1,69 @@
+<!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-</head>
-<body onload="specialistEmu()" style="-webkit-user-select: none;-moz-user-select: none;-ms-user-select: none;-o-user-select: none;user-select: none;"> 
-<h1>Online эмулятор компьютера Специалист</h1>
-
 <style>
-#loadmenu {
+#loadMenu {
     margin: 8px;
     display: none;
     background: gray;
     color: white;
     position: absolute;
     padding: 8px;
+    z-index: 10;
 }
-#loadmenu > div {
+#loadMenu > div {
     padding-bottom: 4pt;
     cursor: pointer;
     text-align: left;
 }
-#loadmenu > div:hover {
+#loadMenu > div:hover {
     text-decoration: underline;
 }
-.keyb {
-    margin-top: 6px;
-}
-.keyb td {
-    border-radius: 4px;
-    cursor: pointer;
-    background: #C0C0C0;
-    font-family: Arial;
-    font-size: 12px;
-    width: 36px;
-    height: 38px;
-    text-align: center;
-    padding: 2px;
-    vertical-align: middle;
-}
-.keyb th {
-    width: 16px;
-}
 #specialistcanvas {
-    image-rendering: optimizeSpeed;             /* Older versions of FF          */
-    image-rendering: -moz-crisp-edges;          /* FF 6.0+                       */
-    image-rendering: -webkit-optimize-contrast; /* Safari                        */
-    image-rendering: -o-crisp-edges;            /* OS X & Windows Opera (12.02+) */
-    image-rendering: pixelated;                 /* Awesome future-browsers       */
-    -ms-interpolation-mode: nearest-neighbor;   /* IE                            */
+    image-rendering: pixelated;
     width: 768px;
     height: 512px;
     border: 1px solid black;
 }
+.keyb {
+    position: relative;
+    width: 768px;
+    height: 274px;
+    margin-top: 6px;
+}
+.keyb > div {
+    position: absolute;
+    box-sizing: border-box;
+    border-radius: 4px;
+    cursor: pointer;
+    background: #C0C0C0;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.2;
+}
+.keyb > div:active {
+    background: #A0A0A0;
+}
+#resetButton {
+    background: #FFC0C0;
+    top: 0px;
+    width: 114px;
+}
+#loadButton {
+    top: 46px;
+    width: 114px;
+}
 </style>
-
+</head>
+<body onload="specialistEmu()" style="-webkit-user-select: none;-moz-user-select: none;-ms-user-select: none;-o-user-select: none;user-select: none;"> 
+<h1>Online эмулятор компьютера Специалист</h1>
 <script src="specialistrom.js" type="application/javascript"></script>
 <script src="filelist.js" type="application/javascript"></script>
 <script src="i8080.js" type="application/javascript"></script>
@@ -60,120 +71,93 @@
 <script src="specialistvideo.js" type="application/javascript"></script>
 <script src="specialistemu.js" type="application/javascript"></script>
 
-<center style="width:770px">
-
 <div id="loadMenu"></div>
 
-<canvas id="specialistcanvas"></canvas><br>
+<canvas id="specialistcanvas" width="384" height="256"></canvas><br>
 
-<table class="keyb" cellspacing="2">
-<tr>
-<td id="key71" colspan="2">F1<br>F</td>
-<td id="key70" colspan="2">F2<br>HELP</td>
-<td id="key69" colspan="2">F3<br>NEW</td>
-<td id="key68" colspan="2">F4<br>LOAD</td>
-<td id="key67" colspan="2">F5<br>SAVE</td>
-<td id="key66" colspan="2">F6<br>RUN</td>
-<td id="key65" colspan="2">F7<br>STOP</td>
-<td id="key64" colspan="2">F8<br>CONT</td>
-<td id="key63" colspan="2">F9<br>EDIT</td>
-<td id="key62" colspan="2">F10<br>■</td>
-<td id="key61" colspan="2">F11<br>□</td>
-<td id="key60" colspan="2">F12<br>◪</td>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-<td id="resetButton" style="background:#FFC0C0">Сброс</td>
-</tr>
-<tr>
-<td id="key59" colspan="2">;<br>+</td>
-<td id="key58" colspan="2">1<br>!</td>
-<td id="key57" colspan="2">2<br>*</td>
-<td id="key56" colspan="2">3<br>#</td>
-<td id="key55" colspan="2">4<br>¤</td>
-<td id="key54" colspan="2">5<br>%</td>
-<td id="key53" colspan="2">6<br>&</td>
-<td id="key52" colspan="2">7<br>'</td>
-<td id="key51" colspan="2">8<br>(</td>
-<td id="key50" colspan="2">9<br>)</td>
-<td id="key49" colspan="2">0<br>&nbsp;</td>
-<td id="key48" colspan="2">-<br>=</td>
-<th></th>
-<th></th>
-<th></th>
-<th></th>
-<td id="loadButton">&nbsp;&nbsp;&nbsp;Загрузить&nbsp;&nbsp;&nbsp;</div>
-</td>
-</tr>
-<tr>
-<th></th>
-<td id="key47" colspan="2">Й<br>J</td>
-<td id="key46" colspan="2">Ц<br>C</td>
-<td id="key45" colspan="2">У<br>U</td>
-<td id="key44" colspan="2">К<br>K</td>
-<td id="key43" colspan="2">Е<br>E</td>
-<td id="key42" colspan="2">Н<br>N</td>
-<td id="key41" colspan="2">Г<br>G</td>
-<td id="key40" colspan="2">Ш<br>[</td>
-<td id="key39" colspan="2">Щ<br>]</td>
-<td id="key38" colspan="2">З<br>Z</td>
-<td id="key37" colspan="2">Х<br>H</td>
-<td id="key36" colspan="2">:<br>*</td>
-</td>
-</tr>
-<tr>
-<th></th>
-<th></th>
-<td id="key35" colspan="2">Ф<br>F</td>
-<td id="key34" colspan="2">Ы<br>Y</td>
-<td id="key33" colspan="2">В<br>W</td>
-<td id="key32" colspan="2">А<br>A</td>
-<td id="key31" colspan="2">П<br>P</td>
-<td id="key30" colspan="2">Р<br>R</td>
-<td id="key29" colspan="2">О<br>O</td>
-<td id="key28" colspan="2">Л<br>L</td>
-<td id="key27" colspan="2">Д<br>D</td>
-<td id="key26" colspan="2">Ж<br>V</td>
-<td id="key25" colspan="2">Э<br>\</td>
-<td id="key24" colspan="2">.<br>></td>
-</tr>
-<tr>
-<th></th>
-<th></th>
-<th></th>
-<td id="key23" colspan="2">Я<br>Q</td>
-<td id="key22" colspan="2">Ч<br>^</td>
-<td id="key21" colspan="2">С<br>S</td>
-<td id="key20" colspan="2">М<br>M</td>
-<td id="key19" colspan="2">И<br>I</td>
-<td id="key18" colspan="2">Т<br>T</td>
-<td id="key17" colspan="2">Ь<br>X</td>
-<td id="key16" colspan="2">Б<br>B</td>
-<td id="key15" colspan="2">Ю<br>@</td>
-<td id="key14" colspan="2">,<br>&lt;</td>
-<td id="key13" colspan="2">/<br>?</td>
-<td id="key12" colspan="2">ЗБ</td>
-</tr>
-<tr>
-<td id="key72" colspan="2">НР</td>
-<th></th>
-<td id="key11" colspan="2">РУС<br>ЛАТ</td>
-<td id="key10" colspan="2">↖</td>
-<td id="key9" colspan="2">↑</td>
-<td id="key8" colspan="2">↓</td>
-<td id="key7" colspan="2">ТАБ</td>
-<td id="key6" colspan="2">АР2</td>
-<td id="key5" colspan="2">&nbsp;</td>
-<td id="key4" colspan="2">←</td>
-<td id="key3" colspan="2">ПВ</td>
-<td id="key2" colspan="2">→</td>
-<td id="key1" colspan="2">ПС</td>
-<td id="key0" colspan="2">ВК</td>
-</tr>
-</table>
-
-</center>
+<div class="keyb">
+    <!-- Row 1 -->
+    <div id="key71" style="left: 0px; top: 0px;">F1<br>F</div>
+    <div id="key70" style="left: 46px; top: 0px;">F2<br>HELP</div>
+    <div id="key69" style="left: 92px; top: 0px;">F3<br>NEW</div>
+    <div id="key68" style="left: 138px; top: 0px;">F4<br>LOAD</div>
+    <div id="key67" style="left: 184px; top: 0px;">F5<br>SAVE</div>
+    <div id="key66" style="left: 230px; top: 0px;">F6<br>RUN</div>
+    <div id="key65" style="left: 276px; top: 0px;">F7<br>STOP</div>
+    <div id="key64" style="left: 322px; top: 0px;">F8<br>CONT</div>
+    <div id="key63" style="left: 368px; top: 0px;">F9<br>EDIT</div>
+    <div id="key62" style="left: 414px; top: 0px;">F10<br>■</div>
+    <div id="key61" style="left: 460px; top: 0px;">F11<br>□</div>
+    <div id="key60" style="left: 506px; top: 0px;">F12<br>◪</div>
+    <div id="resetButton" style="left: 656px; top: 0px;" class="key-action">Сброс</div>
+    <!-- Row 2 -->
+    <div id="key59" style="left: 0px; top: 46px;">;<br>+</div>
+    <div id="key58" style="left: 46px; top: 46px;">1<br>!</div>
+    <div id="key57" style="left: 92px; top: 46px;">2<br>*</div>
+    <div id="key56" style="left: 138px; top: 46px;">3<br>#</div>
+    <div id="key55" style="left: 184px; top: 46px;">4<br>¤</div>
+    <div id="key54" style="left: 230px; top: 46px;">5<br>%</div>
+    <div id="key53" style="left: 276px; top: 46px;">6<br>&amp;</div>
+    <div id="key52" style="left: 322px; top: 46px;">7<br>'</div>
+    <div id="key51" style="left: 368px; top: 46px;">8<br>(</div>
+    <div id="key50" style="left: 414px; top: 46px;">9<br>)</div>
+    <div id="key49" style="left: 460px; top: 46px;">0<br>&nbsp;</div>
+    <div id="key48" style="left: 506px; top: 46px;">-<br>=</div>
+    <div id="loadButton" style="left: 656px; top: 46px;" class="key-action">Загрузить</div>
+    <!-- Row 3 -->
+    <div id="key47" style="left: 23px; top: 92px;">Й<br>J</div>
+    <div id="key46" style="left: 69px; top: 92px;">Ц<br>C</div>
+    <div id="key45" style="left: 115px; top: 92px;">У<br>U</div>
+    <div id="key44" style="left: 161px; top: 92px;">К<br>K</div>
+    <div id="key43" style="left: 207px; top: 92px;">Е<br>E</div>
+    <div id="key42" style="left: 253px; top: 92px;">Н<br>N</div>
+    <div id="key41" style="left: 299px; top: 92px;">Г<br>G</div>
+    <div id="key40" style="left: 345px; top: 92px;">Ш<br>[</div>
+    <div id="key39" style="left: 391px; top: 92px;">Щ<br>]</div>
+    <div id="key38" style="left: 437px; top: 92px;">З<br>Z</div>
+    <div id="key37" style="left: 483px; top: 92px;">Х<br>H</div>
+    <div id="key36" style="left: 529px; top: 92px;">:<br>*</div>
+    <!-- Row 4 -->
+    <div id="key35" style="left: 46px; top: 138px;">Ф<br>F</div>
+    <div id="key34" style="left: 92px; top: 138px;">Ы<br>Y</div>
+    <div id="key33" style="left: 138px; top: 138px;">В<br>W</div>
+    <div id="key32" style="left: 184px; top: 138px;">А<br>A</div>
+    <div id="key31" style="left: 230px; top: 138px;">П<br>P</div>
+    <div id="key30" style="left: 276px; top: 138px;">Р<br>R</div>
+    <div id="key29" style="left: 322px; top: 138px;">О<br>O</div>
+    <div id="key28" style="left: 368px; top: 138px;">Л<br>L</div>
+    <div id="key27" style="left: 414px; top: 138px;">Д<br>D</div>
+    <div id="key26" style="left: 460px; top: 138px;">Ж<br>V</div>
+    <div id="key25" style="left: 506px; top: 138px;">Э<br>\</div>
+    <div id="key24" style="left: 552px; top: 138px;">.<br>&gt;</div>
+    <!-- Row 5 -->
+    <div id="key23" style="left: 69px; top: 184px;">Я<br>Q</div>
+    <div id="key22" style="left: 115px; top: 184px;">Ч<br>^</div>
+    <div id="key21" style="left: 161px; top: 184px;">С<br>S</div>
+    <div id="key20" style="left: 207px; top: 184px;">М<br>M</div>
+    <div id="key19" style="left: 253px; top: 184px;">И<br>I</div>
+    <div id="key18" style="left: 299px; top: 184px;">Т<br>T</div>
+    <div id="key17" style="left: 345px; top: 184px;">Ь<br>X</div>
+    <div id="key16" style="left: 391px; top: 184px;">Б<br>B</div>
+    <div id="key15" style="left: 437px; top: 184px;">Ю<br>@</div>
+    <div id="key14" style="left: 483px; top: 184px;">,<br>&lt;</div>
+    <div id="key13" style="left: 529px; top: 184px;">/<br>?</div>
+    <div id="key12" style="left: 575px; top: 184px;">ЗБ</div>
+    <!-- Row 6 -->
+    <div id="key72" style="left: 0px; top: 230px;">НР</div>
+    <div id="key11" style="left: 69px; top: 230px;">РУС<br>ЛАТ</div>
+    <div id="key10" style="left: 115px; top: 230px;">↖</div>
+    <div id="key9" style="left: 161px; top: 230px;">↑</div>
+    <div id="key8" style="left: 207px; top: 230px;">↓</div>
+    <div id="key7" style="left: 253px; top: 230px;">ТАБ</div>
+    <div id="key6" style="left: 299px; top: 230px;">АР2</div>
+    <div id="key5" style="left: 345px; top: 230px;">&nbsp;</div>
+    <div id="key4" style="left: 391px; top: 230px;">←</div>
+    <div id="key3" style="left: 437px; top: 230px;">ПВ</div>
+    <div id="key2" style="left: 483px; top: 230px;">→</div>
+    <div id="key1" style="left: 529px; top: 230px;">ПС</div>
+    <div id="key0" style="left: 575px; top: 230px;">ВК</div>
+</div>
 
 </body>
 </html>

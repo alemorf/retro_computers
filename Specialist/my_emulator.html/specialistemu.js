@@ -31,8 +31,9 @@ function specialistEmu()
             html += "<div>" + fileList[i] + "</div>";
         loadmenu.innerHTML = html;
 
-        for(var i in loadmenu.childNodes)
-            loadmenu.childNodes[i].onclick = loadMenuClick;
+        loadmenu.querySelectorAll('div').forEach(function(div) {
+            div.onclick = loadMenuClick;
+        });
     }
     makeLoadMenu();
 
@@ -48,11 +49,8 @@ function specialistEmu()
 
     function reset()
     {
-        for(var i in memory)
-        {
-            memory[i] = 0;
-            memory2[i] = 0;
-        }
+        memory.fill(0x55);
+        memory2.fill(0x55);
         cpu.jump(0xC000);
     }
 
@@ -91,14 +89,14 @@ function specialistEmu()
         memory[addr] = byte;
     }
 
-    var last_time = 0;
+    var last_time = performance.now();
     const cpuSpeed = 2000000 / 1000;
-
-    function cpuTick()
+    var videoAccumulator = 0;
+    const videoInterval = 1000 / 50; // 20 мс на кадр
+    function mainLoop(now)
     {
-        var now = new Date().getTime();
         var delta = now - last_time;
-        if(delta > 500) delta = 500;
+        if (delta > 100) delta = 100; 
         last_time = now;
 
         for (var i = 0, is = delta * cpuSpeed; i < is;)
@@ -106,17 +104,19 @@ function specialistEmu()
             window._time = i / cpuSpeed / 1000;
             i += cpu.instruction();
         }
+
+        videoAccumulator += delta;
+        if (videoAccumulator >= videoInterval)
+        {
+            video.make();
+            videoAccumulator %= videoInterval;
+        }
+
+        requestAnimationFrame(mainLoop);
     }
 
-    window.setInterval(cpuTick, 10);
-
-    function videoTick() 
-    {
-        video.make();
-    }
-
-    window.setInterval(videoTick, 1000/50);
     reset();
+    requestAnimationFrame(mainLoop);
 
     var fileInUrl = (document.URL+"").split("?");
     if(fileInUrl.length == 2) include("file_" + fileInUrl[1] + ".js");
