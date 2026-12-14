@@ -1,6 +1,6 @@
 all: micro80cpm.bin
-	cp micro80cpm.bin ../micro80_emulator
-	cd ../micro80_emulator && make
+	cp micro80cpm.bin ../micro80_emulator.html
+	cd ../micro80_emulator.html && make
 
 .PHONY: clean
 clean:
