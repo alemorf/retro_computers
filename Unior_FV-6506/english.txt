@@ -9,7 +9,7 @@ Graph	240x120x8
 Sound	K580VI53
 
 The "Unior FV-6506" is a Soviet home computer and an improved version of the
-"Radio-86RK." In the "Unior," the CPU clock speed was increased from 1.77 to
+"Radio-86RK." In the "Unior," the CPU clock speed was increased from 1.78 to
 2.2 MHz, RAM was expanded from 32 to 128 KB, and the text resolution was raised
 from 64×25 to 80×25 characters. It also added lowercase letters, a 240×120
 semigraphics mode, 8-color support, and three-channel sound powered by the

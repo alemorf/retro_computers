@@ -3,7 +3,7 @@ Electronica KR-03
 Year	1987
 RAM	16 KB
 ROM	2 KB
-CPU	K580VM80A 1.77 MHz
+CPU	K580VM80A 1.78 MHz
 Text	64x25x2
 Graph	128x60x2
 Group	Radio-86RK
