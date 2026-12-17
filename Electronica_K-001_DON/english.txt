@@ -1,0 +1,40 @@
+Electronica K-001 Don
+
+Year	1988
+RAM	32–48 KB
+ROM	2–12 KB
+CPU	K580VM80A 2 MHz
+Graph	384×256×2
+Group	Specialist
+
+The "Electronica K-001 Don" is a variant of the "Specialist" computer featuring
+monochrome graphics, no parallel port, and a membrane keyboard. It was sold both
+as a DIY kit for self-assembly and as a pre-assembled unit.
+
+The computer's mainboard is fitted with 6 ROM sockets. From the factory, only a
+single 2 KB ROM chip is installed, containing "Loader version 1"—a minimal
+utility for loading and running programs from cassette tape. With this firmware,
+the computer cannot run most software because it lacks the standard "Specialist"
+ROM entry points. For full compatibility, two ROM chips must be installed and
+flashed with "Loader version 2" and "Monitor version 2."
+
+The machine comes with only 32 KB of RAM, whereas the standard for the
+"Specialist" is 48 KB—meaning the most interesting software will fail to run.
+To run the full software library, 8 additional K565RU3 memory chips must be
+installed into the empty sockets on the PCB. RU3 chips require three supply
+voltages: −5 V, +5 V, and +12 V. Alternatively, K565RU6 chips can be used, which
+require only a single +5 V supply. However, the RU6 has a different power
+pinout: pin 8 is +5 V (whereas on the RU3 it receives +12 V), while pins 1 and 9
+are unused. Consequently, RU6 chips can only be installed into RU3 sockets after
+rewiring the power traces.
+
+The computer was manufactured at the Rostov plant "Granit," which operated under
+the USSR Ministry of the Electronics Industry.
+
+Photos, firmware, and user manual provided by Brett Hallen.
+
+* https://github.com/BrettHallen/Elektronika_K001_DON - Brett's DON Repository
+* https://youtu.be/PEJ6cLXKCgM - Part 1: Initial Look
+* https://youtu.be/MBkoUaQZSSI - Part 2: First Power On
+* https://youtu.be/eovsz4YsJxw - Part 3: Video Fault
+
